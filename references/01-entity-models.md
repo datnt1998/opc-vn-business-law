@@ -61,7 +61,7 @@ Cần phân biệt với:
 - Muốn có thêm nhà đầu tư: tăng vốn bằng cách huy động thêm người → phải chuyển sang TNHH 2TV hoặc cổ phần (Điều 87.2).
 
 **Ưu:** pháp nhân + trách nhiệm hữu hạn + một chủ quyết; phù hợp "doanh nghiệp một người".
-**Nhược:** vẫn phải có Chủ tịch công ty theo luật hiện hành; khó gọi vốn hơn cổ phần.
+**Nhược:** vẫn phải có Chủ tịch công ty theo Điều 85; khó gọi vốn hơn cổ phần. Từ **01/07/2027**, riêng công ty siêu nhỏ chuyển từ hộ hoặc cá nhân kinh doanh không bắt buộc có Chủ tịch ([Luật 28/2026, Điều 20 khoản 9](<02-sme-law-2026.md>)).
 
 ### Công ty TNHH hai thành viên trở lên
 
@@ -89,7 +89,7 @@ Cần phân biệt với:
 
 | Từ → Đến | Cách làm | Lưu ý |
 |---|---|---|
-| Hộ kinh doanh → TNHH/CP | Đăng ký thành lập mới + chuyển giao tài sản, hợp đồng, lao động; tham khảo hỗ trợ tại Nghị định 80/2021/NĐ-CP | Không tự động kế thừa toàn bộ; phải xử lý nợ, thuế, hợp đồng, giấy phép |
+| Hộ kinh doanh → TNHH/CP | Đăng ký thành lập mới + chuyển giao tài sản, hợp đồng, lao động; tham khảo hỗ trợ tại Nghị định 80/2021/NĐ-CP; từ 01/07/2027 theo Điều 20 [Luật 28/2026](<02-sme-law-2026.md>) | Trước 01/07/2027: không tự động kế thừa toàn bộ; phải xử lý nợ, thuế, hợp đồng, giấy phép. Từ mốc đó công ty kế thừa quyền, nghĩa vụ của hộ, nhưng chủ hộ vẫn chịu trách nhiệm bằng toàn bộ tài sản với nợ cũ |
 | DNTN → TNHH/CP | Thường thành lập mới + chuyển giao; kiểm tra hướng dẫn của cơ quan đăng ký kinh doanh | Chủ DNTN vẫn chịu trách nhiệm với nợ cũ |
 | TNHH MTV → TNHH 2TV | Kết nạp thêm thành viên, đăng ký thay đổi | Phải sửa điều lệ, cơ cấu quản trị |
 | TNHH → Cổ phần | Chuyển đổi theo Luật Doanh nghiệp (Điều 202) | Định giá, xử lý cổ phần, thuế chuyển nhượng |

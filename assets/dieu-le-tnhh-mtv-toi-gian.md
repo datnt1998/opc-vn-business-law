@@ -5,7 +5,7 @@
 > - Phải đối chiếu Luật Doanh nghiệp 2020, văn bản hướng dẫn và điều lệ mẫu hiện hành.
 > - Không dùng nguyên bản cho hồ sơ thật khi chưa được luật sư/người có chuyên môn rà soát.
 > - Các chỗ `[...]` là nơi điền thông tin.
-> - Mẫu này giữ **Chủ tịch công ty** theo luật hiện hành.
+> - Mẫu này giữ **Chủ tịch công ty** theo Điều 85 Luật Doanh nghiệp 2020. Ngoại lệ không có Chủ tịch (Luật 28/2026, Điều 20 khoản 9) chỉ có từ 01/07/2027 và chỉ cho công ty siêu nhỏ chuyển từ hộ, cá nhân kinh doanh.
 
 ---
 

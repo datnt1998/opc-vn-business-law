@@ -2,6 +2,20 @@
 
 > Đây là khung thực hiện tham khảo. Thứ tự và hồ sơ có thể khác theo địa phương, ngành nghề và loại hình đích. Luôn kiểm tra với cơ quan đăng ký kinh doanh/cơ quan thuế trước khi nộp.
 
+## Chuyển trước hay sau 01/07/2027?
+
+[Luật 28/2026/QH16](<02-sme-law-2026.md>) Điều 20 có hiệu lực **01/07/2027**. Nhiều hỗ trợ cần nghị định hướng dẫn, chưa thấy bản ký tại 24/12/2026.
+
+| Nội dung | Trước 01/07/2027 | Từ 01/07/2027 (Điều 20) |
+|---|---|---|
+| Kế thừa quyền, nghĩa vụ | Làm phụ lục, chuyển giao từng việc như bước 8 | Kế thừa toàn bộ theo luật; chủ hộ vẫn chịu trách nhiệm bằng toàn bộ tài sản với nợ chưa trả, trừ khi có thỏa thuận khác |
+| Thời hạn cấp giấy | Theo quy định đăng ký hiện hành | 01 ngày làm việc |
+| Giấy phép con còn hạn | Hỏi từng cơ quan cấp phép | Dùng tiếp nếu điều kiện thực tế không đổi, đổi tên chủ thể miễn phí |
+| Kế toán, thuế siêu nhỏ | Theo quy mô thực tế | Được dùng 36 tháng |
+| Chủ tịch công ty | Bắt buộc | Không bắt buộc nếu là TNHH MTV siêu nhỏ do cá nhân làm chủ |
+
+Không nên hoãn chỉ để chờ ưu đãi nếu đang cần pháp nhân, hóa đơn hoặc giới hạn trách nhiệm. Nếu không gấp, so phần được hỗ trợ với chi phí chờ. Miễn TNDN 03 năm theo [Luật 33/2026](<05-tax.md>) áp dụng từ 01/01/2027 cho DNNVV được cấp giấy chứng nhận lần đầu; hỏi kế toán về công ty chuyển từ hộ và công ty lập cuối 2026.
+
 ## Cổng quyết định — có nên chuyển đổi?
 
 Chuyển đổi có lợi khi:
@@ -55,7 +69,7 @@ Thành phần cơ bản (kiểm tra mẫu hiện hành):
 ### Bước 4 — Nộp hồ sơ và nhận Giấy chứng nhận
 
 - Nộp trực tuyến qua Cổng thông tin đăng ký doanh nghiệp hoặc trực tiếp tại cơ quan đăng ký kinh doanh.
-- Thời gian xử lý tham khảo: khoảng 3 ngày làm việc (một số trường hợp 1 ngày nếu đủ điều kiện; dự thảo 2026 đề xuất 1 ngày cho hộ chuyển đổi).
+- Thời gian xử lý tham khảo: khoảng 3 ngày làm việc (một số trường hợp 1 ngày nếu đủ điều kiện; từ 01/07/2027 là 01 ngày làm việc cho hộ, cá nhân kinh doanh chuyển đổi, Luật 28/2026 Điều 20 khoản 2).
 - Kiểm tra kỹ thông tin trên Giấy chứng nhận: tên, mã số thuế, ngành nghề, vốn, người đại diện.
 
 ### Bước 5 — Con dấu và chữ ký số
@@ -117,7 +131,7 @@ Thành phần cơ bản (kiểm tra mẫu hiện hành):
 
 ## Chi phí cần dự trù (định tính)
 
-- Lệ phí đăng ký doanh nghiệp, phí công bố (có thể được miễn cho hộ chuyển đổi).
+- Lệ phí đăng ký doanh nghiệp, phí công bố (có thể được miễn cho hộ chuyển đổi; từ 01/07/2027 miễn theo Luật 28/2026 Điều 20 khoản 3).
 - Chữ ký số, hóa đơn điện tử.
 - Khắc dấu (nếu dùng).
 - Dịch vụ kế toán hằng tháng/quý.
@@ -130,7 +144,7 @@ Không nên báo giá "trọn gói" khi chưa rà soát nợ, tài sản và ng�
 
 1. **Tưởng chuyển đổi là xóa nợ cũ.** Sai. Chủ hộ/DNTN vẫn chịu trách nhiệm với nợ phát sinh trước chuyển đổi.
 2. **Không chuyển hợp đồng lao động/BHXH.** Phát sinh tranh chấp, chậm đóng.
-3. **Giấy phép con không tự chuyển.** Phải làm thủ tục mới.
+3. **Giấy phép con không tự chuyển.** Phải làm thủ tục mới. Từ 01/07/2027 được dùng tiếp giấy phép còn hiệu lực nếu điều kiện thực tế không đổi, nhưng vẫn phải làm thủ tục đổi tên chủ thể.
 4. **Hóa đơn của hộ chưa thanh lý.** Không đóng được hộ.
 5. **Tài sản đứng tên cá nhân nhưng đưa vào công ty không có giấy tờ.** Rủi ro thuế và sở hữu.
 6. **Không cập nhật ngân hàng/sàn TMĐT.** Tiền vẫn chảy về tài khoản cũ.

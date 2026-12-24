@@ -14,6 +14,11 @@ import json
 import math
 import sys
 
+# Trần doanh thu căn cứ của nhánh % doanh thu theo kỳ tính thuế.
+# 2026: Luật67/2025 Điều11(2)(b), NĐ320 Điều12(4), kèm điều kiện không xác định chi phí/thu nhập.
+# 2027: Luật33/2026/QH16 Điều1(3), Điều4(2): tới 10 tỷ, doanh nghiệp được lựa chọn.
+TRAN_PHUONG_PHAP_DOANH_THU = {2026: 3e9, 2027: 10e9}
+
 # NĐ320/2025 Điều12(4), không phải tỷ lệ TNCN/GTGT của hộ kinh doanh.
 TY_LE_NGANH = {
     'hang-hoa': .003,
@@ -25,7 +30,7 @@ TY_LE_NGANH = {
 }
 DISCLAIMER = (
     'Thông tin tham khảo, không phải tư vấn thuế. Chỉ sàng lọc sơ bộ cho doanh nghiệp '
-    'thành lập theo pháp luật Việt Nam trong kỳ 2026; không áp dụng cho hộ kinh doanh. '
+    'thành lập theo pháp luật Việt Nam trong kỳ 2026 hoặc 2027; không áp dụng cho hộ kinh doanh. '
     'Kiểm văn bản hiện hành và hỏi kế toán hành nghề trước khi kê khai.'
 )
 
@@ -100,16 +105,18 @@ def tinh(doanh_thu: float, loi_nhuan: float, ty_le: float, thue_suat: float) -> 
         'Mô phỏng trước miễn/giảm, không phải quyết toán. Thu nhập tính thuế là giả định, '
         'không mặc nhiên bằng lợi nhuận kế toán. GTGT phải xét độc lập; '
         'mô phỏng không xác nhận ngành, kỳ tính thuế hay điều kiện pháp lý.'
-        + (' Nếu xét kỳ 2026–2027, doanh thu không quá 10 tỷ cần kiểm NQ43/2026/QH16; '
-           'chưa xác minh đầy đủ hướng dẫn cuối cùng, chưa áp giảm 30%.' if doanh_thu <= 10e9 else ''),
+        + (' Nếu xét kỳ 2026–2027, doanh thu không quá 10 tỷ cần kiểm NQ43/2026/QH16 '
+           'và NĐ398/2026 Điều3; chưa áp giảm 30%.' if doanh_thu <= 10e9 else ''),
         DISCLAIMER,
     )
 
 
 def danh_gia(args: argparse.Namespace) -> dict:
     """Sàng lọc phạm vi hẹp; mọi số so sánh đều là mô phỏng trước ưu đãi."""
+    ky = args.ky
+    tran = TRAN_PHUONG_PHAP_DOANH_THU[ky]
     canh_bao = [
-        'Chỉ xét sơ bộ doanh nghiệp Việt Nam, kỳ 2026, không phải hộ kinh doanh; '
+        f'Chỉ xét sơ bộ doanh nghiệp Việt Nam, kỳ {ky}, không phải hộ kinh doanh; '
         'không xác nhận doanh thu căn cứ đã đúng hoặc phân loại ngành hợp lệ.',
         'Doanh thu căn cứ phải xác định theo NĐ320 Điều11: năm trước liền kề, '
         'gồm doanh thu tài chính/thu nhập khác, quy đổi kỳ dưới 12 tháng khi áp dụng. '
@@ -121,14 +128,27 @@ def danh_gia(args: argparse.Namespace) -> dict:
     if args.doanh_thu <= 10e9:
         canh_bao.append(
             'NQ43/2026/QH16 giảm 30% số thuế phải nộp kỳ 2026–2027 có điều kiện; '
-            'chưa xác minh đầy đủ hướng dẫn cuối cùng, không tự áp giảm hoặc đổi thuế suất.'
+            'cách tự xác định khi tạm nộp theo NĐ398/2026 Điều3 (doanh thu xét gồm cả tài chính, '
+            'thu nhập khác). Công cụ không tự áp giảm hoặc đổi thuế suất.'
         )
-    missing = [name for name, value in (
+    if ky == 2027:
+        canh_bao.append(
+            'Kỳ 2027 theo Luật33/2026/QH16: căn cứ không quá 10 tỷ được lựa chọn phương pháp. '
+            'Nghị định hướng dẫn chưa xác minh tại 24/12/2026: kiểm cách đăng ký, thời gian ổn định '
+            'và tỷ lệ ngành (đang tạm lấy từ NĐ320). Kiểm miễn 03 năm cho DNNVV cấp giấy lần đầu; '
+            'chọn % doanh thu có thể mất ưu đãi cần kê khai.'
+        )
+    else:
+        canh_bao.append('Kỳ 2026 dùng mức 3 tỷ. Từ kỳ 2027 mức là 10 tỷ và được lựa chọn: dùng --ky 2027.')
+    can_co = [
         ('doanh_thu_can_cu', args.doanh_thu_can_cu), ('nganh', args.nganh),
         ('xac_dinh_chi_phi', args.xac_dinh_chi_phi), ('ngoai_le', args.ngoai_le),
-    ) if value is None]
+    ]
+    if ky == 2027:  # Luật33 bỏ điều kiện không xác định được chi phí/thu nhập
+        can_co = [item for item in can_co if item[0] != 'xac_dinh_chi_phi']
+    missing = [name for name, value in can_co if value is None]
     result = dict(
-        che_do='danh-gia', trang_thai='thieu_du_kien', doanh_thu=args.doanh_thu,
+        che_do='danh-gia', ky=ky, trang_thai='thieu_du_kien', doanh_thu=args.doanh_thu,
         doanh_thu_can_cu=args.doanh_thu_can_cu, thue_suat=None, ty_le_doanh_thu=None,
         so_sanh=None, du_kien_thieu=missing, canh_bao=canh_bao, disclaimer=DISCLAIMER,
     )
@@ -142,9 +162,12 @@ def danh_gia(args: argparse.Namespace) -> dict:
     if args.doanh_thu_can_cu <= 1e9:
         result['trang_thai'] = 'can_kiem_tra_mien_thue'
         canh_bao.append('Kiểm miễn TNDN theo NĐ141/2026 Điều2; thuế suất trước miễn không phải số phải nộp.')
-    elif args.doanh_thu_can_cu > 3e9 or args.xac_dinh_chi_phi == 'co':
+    elif args.doanh_thu_can_cu > tran or (ky == 2026 and args.xac_dinh_chi_phi == 'co'):
         result['trang_thai'] = 'khong_du_dieu_kien'
-        canh_bao.append('Không đạt nhánh % doanh thu NĐ320 Điều12(4): căn cứ <=3 tỷ và không xác định chi phí/thu nhập.')
+        canh_bao.append(
+            'Không đạt nhánh % doanh thu NĐ320 Điều12(4): căn cứ <=3 tỷ và không xác định chi phí/thu nhập.'
+            if ky == 2026 else
+            'Không đạt nhánh lựa chọn của Luật33/2026 Điều1(3): căn cứ phải không quá 10 tỷ.')
     else:
         result['trang_thai'] = 'du_dieu_kien_so_bo'
         result['ty_le_doanh_thu'] = TY_LE_NGANH[args.nganh]
@@ -152,7 +175,10 @@ def danh_gia(args: argparse.Namespace) -> dict:
         if args.loi_nhuan is not None:
             result['so_sanh'] = asdict(tinh(args.doanh_thu, args.loi_nhuan,
                                            result['ty_le_doanh_thu'], result['thue_suat']))
-            canh_bao.append('Thu nhập đưa vào so sánh chỉ là giả định kịch bản; nếu thực tế xác định được chi phí/thu nhập thì phải đánh giá lại điều kiện.')
+            canh_bao.append(
+                'Thu nhập đưa vào so sánh chỉ là giả định kịch bản; nếu thực tế xác định được chi phí/thu nhập thì phải đánh giá lại điều kiện.'
+                if ky == 2026 else
+                'Thu nhập đưa vào so sánh là giả định trước miễn/giảm; so lại hai cách sau miễn/giảm trước khi chọn.')
     return result
 
 
@@ -186,14 +212,16 @@ def self_test() -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    p = argparse.ArgumentParser(description='Sàng lọc TNDN kỳ 2026 hoặc mô phỏng trước ưu đãi; không quyết toán')
+    p = argparse.ArgumentParser(description='Sàng lọc TNDN kỳ 2026/2027 hoặc mô phỏng trước ưu đãi; không quyết toán')
     p.add_argument('--che-do', choices=['danh-gia', 'mo-phong'], default='danh-gia')
+    p.add_argument('--ky', type=int, choices=sorted(TRAN_PHUONG_PHAP_DOANH_THU), default=None,
+                   help='Kỳ tính thuế để đánh giá (mặc định 2026)')
     p.add_argument('--doanh-thu', type=float, help='Doanh thu kỳ hiện tại, đồng')
     p.add_argument('--loi-nhuan', '--thu-nhap-tinh-thue', dest='loi_nhuan', type=float,
                    help='Thu nhập tính thuế GIẢ ĐỊNH trước ưu đãi; không tự lấy lợi nhuận kế toán')
     p.add_argument('--doanh-thu-can-cu', type=float, help='Doanh thu kỳ trước đã xác định/quy đổi đúng quy định; DN mới cần kiểm riêng')
     p.add_argument('--nganh', choices=TY_LE_NGANH)
-    p.add_argument('--xac-dinh-chi-phi', choices=['co', 'khong'], help='Có xác định được chi phí/thu nhập thực tế?')
+    p.add_argument('--xac-dinh-chi-phi', choices=['co', 'khong'], help='Có xác định được chi phí/thu nhập thực tế? Bắt buộc cho kỳ 2026')
     p.add_argument('--ngoai-le', choices=['co', 'khong'], help='Có liên kết, thu nhập đặc thù, DN mới hoặc ngoại lệ chưa loại trừ?')
     p.add_argument('--ty-le', type=float, help='Chỉ mô phỏng: phân số thập phân, 1,5%% nhập 0.015')
     p.add_argument('--thue-suat', type=float, help='Chỉ mô phỏng: phân số thập phân, 17%% nhập 0.17')
@@ -211,7 +239,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.doanh_thu_can_cu is not None:
             kiem_tra_so(args.doanh_thu_can_cu, 'Doanh thu căn cứ', cho_phep_khong=True)
         if args.che_do == 'mo-phong':
-            if any(x is not None for x in (args.doanh_thu_can_cu, args.nganh, args.xac_dinh_chi_phi, args.ngoai_le)):
+            if any(x is not None for x in (args.ky, args.doanh_thu_can_cu, args.nganh, args.xac_dinh_chi_phi, args.ngoai_le)):
                 p.error('Mô phỏng không nhận cờ đánh giá điều kiện; dùng --che-do danh-gia riêng')
             if any(x is None for x in (args.loi_nhuan, args.ty_le, args.thue_suat)):
                 p.error('Mô phỏng cần --thu-nhap-tinh-thue, --ty-le và --thue-suat tường minh')
@@ -223,11 +251,12 @@ def main(argv: list[str] | None = None) -> int:
         else:
             if args.ty_le is not None or args.thue_suat is not None:
                 p.error('Không override tỷ lệ trong đánh giá; dùng --che-do mo-phong cho số giả định')
+            args.ky = args.ky or 2026
             result = danh_gia(args)
             if args.json:
                 print(json.dumps(result, ensure_ascii=False, allow_nan=False, indent=2))
             else:
-                print('Trạng thái:', result['trang_thai'])
+                print('Kỳ:', result['ky'], '- Trạng thái:', result['trang_thai'])
                 if result['du_kien_thieu']:
                     print('Thiếu:', ', '.join(result['du_kien_thieu']))
                 for warning in result['canh_bao']:

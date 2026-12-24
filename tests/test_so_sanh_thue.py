@@ -135,6 +135,31 @@ class CliTests(unittest.TestCase):
         self.assertTrue(any('43/2026' in text for text in result['canh_bao']))
         self.assertTrue(any('GTGT' in text for text in result['canh_bao']))
 
+    def test_period_2027_allows_choice_up_to_10_billion(self):
+        base = ['--doanh-thu', '8e9', '--doanh-thu-can-cu', '8e9', '--nganh', 'dich-vu',
+                '--ngoai-le', 'khong', '--loi-nhuan', '1.2e9', '--json']
+        old = json.loads(self.run_cli(*base, '--xac-dinh-chi-phi', 'co').stdout)
+        self.assertEqual((old['ky'], old['trang_thai']), (2026, 'khong_du_dieu_kien'))
+        for extra in ([], ['--xac-dinh-chi-phi', 'co'], ['--xac-dinh-chi-phi', 'khong']):
+            with self.subTest(extra=extra):
+                new = json.loads(self.run_cli(*base, '--ky', '2027', *extra).stdout)
+                self.assertEqual(new['trang_thai'], 'du_dieu_kien_so_bo')
+                self.assertEqual(new['thue_suat'], .17)
+                self.assertAlmostEqual(new['so_sanh']['thue_theo_doanh_thu'], 120e6)
+                self.assertTrue(any('33/2026' in text for text in new['canh_bao']))
+
+    def test_period_2027_boundaries(self):
+        for basis, expected in [('1e9', 'can_kiem_tra_mien_thue'), ('1000000001', 'du_dieu_kien_so_bo'),
+                                ('10e9', 'du_dieu_kien_so_bo'), ('10000000001', 'khong_du_dieu_kien')]:
+            with self.subTest(basis=basis):
+                self.assertEqual(self.assessment('--ky', '2027', '--doanh-thu-can-cu', basis)['trang_thai'], expected)
+
+    def test_period_flag_rejected_in_simulation_and_unknown_year(self):
+        args = ['--che-do', 'mo-phong', '--doanh-thu', '8e9', '--loi-nhuan', '1.2e9',
+                '--ty-le', '.015', '--thue-suat', '.17', '--json']
+        self.assertEqual(self.run_cli(*args, '--ky', '2027').returncode, 2)
+        self.assertEqual(self.run_cli('--doanh-thu', '8e9', '--ky', '2028', '--json').returncode, 2)
+
     def test_each_sector_has_own_rate(self):
         for sector, expected in [('hang-hoa', .003), ('san-xuat', .012),
                                  ('dich-vu', .015), ('cho-thue-dai-ly', .04),

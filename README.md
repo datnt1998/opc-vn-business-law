@@ -25,7 +25,8 @@ Hai tên tệp trong ví dụ là minh họa, không có sẵn trong repo. Nếu
 - Nên kinh doanh dưới mô hình nào?
 - Chuyển hộ kinh doanh lên công ty cần gì?
 - Có bắt buộc Chủ tịch công ty, kế toán trưởng không?
-- Dự thảo Luật Phát triển DNNVV 2026 có gì mới, đã áp dụng được chưa?
+- Luật Phát triển DNNVV mới (28/2026/QH16) có gì, khi nào áp dụng?
+- Từ 2027 công ty hoặc hộ doanh thu dưới 10 tỷ nên chọn cách tính thuế nào?
 - Điều kiện áp dụng thuế theo % doanh thu là gì?
 - Tin về miễn thuế hàng qua sàn nói đúng đến đâu, và ảnh hưởng gì tới shop của tôi?
 
@@ -36,9 +37,9 @@ Hai tên tệp trong ví dụ là minh họa, không có sẵn trong repo. Nếu
 | File | Nội dung |
 |---|---|
 | `SKILL.md` | Hướng dẫn cho AI: quy trình, nguyên tắc, mẫu câu trả lời, disclaimer |
-| `references/00-legal-status.md` | **Nguồn sự thật** về văn bản nào đang hiệu lực, văn bản nào là dự thảo |
+| `references/00-legal-status.md` | **Nguồn sự thật** về văn bản nào đang hiệu lực, văn bản nào đã ban hành nhưng chưa đến ngày, văn bản nào là dự thảo |
 | `references/01-entity-models.md` | So sánh hộ kinh doanh, DNTN, TNHH MTV, TNHH 2TV, cổ phần |
-| `references/02-draft-sme-law-2026.md` | Dự thảo Luật Phát triển DNNVV 2026, Điều 20 khoản 8 |
+| `references/02-sme-law-2026.md` | Luật Phát triển DNNVV 28/2026/QH16, hiệu lực 01/07/2027: Điều 20 khoản 9 và các hỗ trợ khi chuyển từ hộ lên công ty |
 | `references/03-governance-tnhh-mtv.md` | Chủ tịch công ty, Giám đốc, người đại diện, điều lệ |
 | `references/04-accounting.md` | Kế toán trưởng, Thông tư 58/2026, chế độ kế toán siêu nhỏ |
 | `references/05-tax.md` | Thuế TNDN/GTGT, chọn phương pháp, lịch kê khai |
@@ -98,7 +99,7 @@ Nói với agent bằng ngôn ngữ tự nhiên:
 - "Tôi đang là hộ kinh doanh bán hàng online, doanh thu 6 tỷ/năm. Có nên lên công ty TNHH một thành viên?"
 - "Công ty TNHH một thành viên có bắt buộc Chủ tịch công ty không?"
 - "Doanh nghiệp siêu nhỏ có cần kế toán trưởng không?"
-- "Dự thảo Luật Phát triển DNNVV 2026 có gì mới về doanh nghiệp một người?"
+- "Luật Phát triển DNNVV mới có gì về doanh nghiệp một người? Công ty tôi có thuộc diện không?"
 - "So sánh giúp tôi thuế theo % doanh thu và kê khai, doanh thu 8 tỷ, lợi nhuận 1,2 tỷ."
 - "Soạn checklist chuyển đổi hộ kinh doanh lên công ty cho tôi."
 - "Hộ kinh doanh bán qua sàn và cửa hàng, sàn đã giữ thuế thì còn phải khai và xuất hóa đơn không?"
@@ -108,7 +109,7 @@ Agent sẽ đọc `SKILL.md`, mở file chuyên đề tương ứng, và trả l
 
 ## Tính thuế: kiểm điều kiện trước, mô phỏng sau
 
-Từ **1.1.0**, CLI mặc định sàng lọc điều kiện, không còn tự dùng 1,5%/20%. Đây là thay đổi giao diện có chủ đích để tránh trả số sai khi thiếu dữ kiện. Phạm vi đánh giá: doanh nghiệp thành lập theo pháp luật Việt Nam, kỳ 2026; không phải công cụ tính thuế hộ kinh doanh hoặc quyết toán tự động.
+Từ **1.1.0**, CLI mặc định sàng lọc điều kiện, không còn tự dùng 1,5%/20%. Đây là thay đổi giao diện có chủ đích để tránh trả số sai khi thiếu dữ kiện. Phạm vi đánh giá: doanh nghiệp thành lập theo pháp luật Việt Nam, kỳ 2026 (mặc định) hoặc kỳ 2027 với `--ky 2027`; không phải công cụ tính thuế hộ kinh doanh hoặc quyết toán tự động.
 
 ```bash
 # Chỉ có doanh thu/lợi nhuận: trả thiếu dữ kiện, không kết luận chọn cách nộp.
@@ -119,6 +120,11 @@ python3 scripts/so_sanh_thue.py --doanh-thu 8e9 --doanh-thu-can-cu 8e9 \
   --nganh dich-vu --xac-dinh-chi-phi khong --ngoai-le khong --json
 # Không đạt nhánh % doanh thu <=3 tỷ; không sinh bảng chọn phương pháp.
 
+# Cùng công ty, kỳ 2027: Luật 33/2026 cho chọn khi căn cứ <=10 tỷ.
+python3 scripts/so_sanh_thue.py --ky 2027 --doanh-thu 8e9 --doanh-thu-can-cu 8e9 \
+  --nganh dich-vu --ngoai-le khong --loi-nhuan 1.2e9 --json
+# 120 triệu so với 204 triệu, trước miễn/giảm.
+
 # Phép tính giả định thuần túy, không chứng minh quyền áp dụng hay số thực nộp:
 python3 scripts/so_sanh_thue.py --che-do mo-phong --doanh-thu 8e9 \
   --thu-nhap-tinh-thue 1.2e9 --ty-le 0.015 --thue-suat 0.17 --json
@@ -128,7 +134,7 @@ python3 scripts/so_sanh_thue.py --che-do mo-phong --doanh-thu 8e9 \
 - Tỷ lệ nhập **thập phân duy nhất**: 1,5% → `0.015`, 17% → `0.17`; cách nhập cũ `1.5` bị từ chối, không đoán định dạng.
 - `--thu-nhap-tinh-thue` là thu nhập **giả định** trước ưu đãi; `--loi-nhuan` là alias tương thích, không tự chuyển lợi nhuận kế toán thành căn cứ thuế.
 - Cần biết ngành, doanh thu căn cứ, khả năng xác định chi phí/thu nhập và ngoại lệ. Doanh nghiệp mới/chưa loại trừ ngoại lệ phải kiểm riêng, không tự gán thuế suất.
-- Có nhánh kiểm miễn ngưỡng 1 tỷ và cảnh báo giảm số thuế theo NQ43/2026; **chưa tính miễn/giảm**, chưa xác minh đầy đủ nghị định hướng dẫn cuối cùng. 204 triệu không phải cam kết số thực nộp.
+- Có nhánh kiểm miễn ngưỡng 1 tỷ và cảnh báo giảm số thuế theo NQ43/2026, NĐ398/2026; **chưa tính miễn/giảm**. 204 triệu không phải cam kết số thực nộp.
 - GTGT được đánh giá độc lập với TNDN. Chọn TT58/TT133/TT99 cũng không tự tạo quyền chọn phương pháp thuế.
 
 Xem `references/05-tax.md` về nguồn/điều kiện, `evals/README.md` về cách chấm. Unit test và eval CLI chạy tự động; rubric câu trả lời cần người hoặc mô hình chấm bằng chứng, không suy test script xanh thành tư vấn pháp lý đúng toàn diện.
@@ -144,16 +150,18 @@ Nội dung pháp lý/kinh doanh đăng chủ yếu ở nhóm Tự động hóa; 
 
 ## Phạm vi
 
-**Có:** chọn mô hình, chuyển đổi, quản trị công ty một người, kế toán siêu nhỏ, thuế cơ bản, checklist hồ sơ, dự thảo luật 2026; tra cứu TNCN/GTGT HKD và xuất/sửa hóa đơn điện tử có dẫn nguồn. Không có công cụ tính thuế HKD tự động hoặc chức năng phát hành/sửa hóa đơn thật.
+**Có:** chọn mô hình, chuyển đổi, quản trị công ty một người, kế toán siêu nhỏ, thuế cơ bản, checklist hồ sơ, Luật Phát triển DNNVV 28/2026; tra cứu TNCN/GTGT HKD và xuất/sửa hóa đơn điện tử có dẫn nguồn. Không có công cụ tính thuế HKD tự động hoặc chức năng phát hành/sửa hóa đơn thật.
 
 **Không:** tranh chấp, tố tụng, M&A, đầu tư nước ngoài, phá sản, ngành nghề có điều kiện phức tạp, tối ưu thuế xuyên biên giới. Những việc này cần luật sư/kế toán hành nghề.
 
 ## Trạng thái dữ liệu
 
-- **Thuế/kế toán DN rà soát một phần ngày 28/10/2026; HKD/hóa đơn đối chiếu nguồn 29–30/10**, hoàn thiện tài liệu/kiểm thử 31/10; không phải xác nhận hiệu lực toàn bộ tài liệu. Nội dung mô hình/quản trị/dự thảo khác giữ mốc 17/10/2026 và phải kiểm lại trước dùng.
-- Dự thảo Luật Phát triển DNNVV: **chưa phải luật theo hồ sơ 17/10**, dự kiến hiệu lực 01/7/2027; cần kiểm tiến trình mới trước trích dẫn.
+- **Cập nhật một phần ngày 24/12/2026** cho các văn bản mới nêu ở đầu `references/00-legal-status.md`. Phần thuế/kế toán DN khác giữ mốc 28/10; HKD/hóa đơn 29–30/10; lao động, đăng ký kinh doanh 05/12; hàng nhập qua sàn 07/12; mô hình kinh doanh 17/10. Không phải xác nhận hiệu lực toàn bộ tài liệu.
+- **Luật Phát triển DNNVV 28/2026/QH16** đã thông qua 20/11/2026, hiệu lực **01/07/2027**. Nội dung doanh nghiệp một người ở Điều 20 **khoản 9** (dự thảo ghi khoản 8).
+- **Luật 33/2026/QH16** có hiệu lực 01/01/2027: từ kỳ 2027, doanh nghiệp và hộ kinh doanh tới 10 tỷ được chọn cách tính thuế; DNNVV được miễn TNDN 03 năm từ khi được cấp giấy chứng nhận lần đầu. Nghị định hướng dẫn chưa thấy bản ký tại 24/12/2026.
+- **Mức GTGT 8% hết hạn 31/12/2026**, chưa tìm thấy văn bản gia hạn: kiểm lại trước khi xuất hóa đơn đầu năm.
 - TT58/2026: hiệu lực 01/7/2026, áp dụng năm tài chính bắt đầu từ/sau ngày đó. TT99/2025: hiệu lực 01/01/2026; DNNVV có quyền lựa chọn, không mặc nhiên thay TT133.
-- Đã kiểm trực quan TT46 Điều 3 sửa Điều 10 TT133 và TT99 Điều 2/31; chưa khóa toàn bộ chuỗi sửa đổi trên VBPL hoặc nghị định hướng dẫn NQ43 cuối cùng. Xem giới hạn tại `references/00-legal-status.md` và `references/08-sources.md`.
+- Đã kiểm trực quan TT46 Điều 3 sửa Điều 10 TT133 và TT99 Điều 2/31; chưa khóa toàn bộ chuỗi sửa đổi trên VBPL. NQ43 đã có NĐ 398/2026 hướng dẫn. Xem giới hạn tại `references/00-legal-status.md` và `references/08-sources.md`.
 - Kiểm văn bản hiện hành ở mỗi lần tư vấn thuế; không chờ hết 6 tháng mới kiểm.
 
 ## Miễn trừ trách nhiệm (tóm tắt)
@@ -180,6 +188,7 @@ Ghi công đề xuất:
 
 ## Phiên bản
 
+- **1.7.0** — 24/12/2026 — cập nhật Luật Phát triển DNNVV 28/2026 (thay nội dung dự thảo), Luật 33/2026 về thuế từ kỳ 2027, NĐ 398/2026, NĐ 283/2026, lương tối thiểu và ngày lễ 2027, dịch vụ kế toán; công cụ thuế thêm `--ky 2027`. Xem [changelog](CHANGELOG.md).
 - **1.6.0** — 07/12/2026 — thêm chuyên đề hàng nhập qua sàn, kho ngoại quan và quy trình kiểm nhận định từ bài, ảnh, bình luận theo bối cảnh người hỏi. Đã có trên `main`, chưa có GitHub Release riêng.
 - **1.5.0** — 05/12/2026 — thêm checklist thủ tục đăng ký doanh nghiệp/hộ kinh doanh và danh bạ Sở Nội vụ. Xem [changelog](CHANGELOG.md) để biết phạm vi đối chiếu nguồn.
 - **1.4.0** — 05/12/2026 — thêm bộ 7 báo cáo lao động cuối năm (tự xác định diện phải nộp, kỳ 6 tháng hay quên, kinh nghiệm thực tế); ghi nhận TT 58/2026/TT-BYT thay TT 19/2016 cho báo cáo y tế lao động từ 15/01/2027; 1 kịch bản đánh giá.

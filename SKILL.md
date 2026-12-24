@@ -4,12 +4,12 @@ description: >-
   Cẩm nang pháp lý – thuế – kế toán cho doanh nghiệp một người tại Việt Nam:
   chọn hộ kinh doanh/DNTN/TNHH một thành viên, chuyển hộ lên công ty, Chủ tịch công ty,
   kế toán trưởng, điều lệ, TNDN/GTGT, kế toán siêu nhỏ, TNCN/GTGT hộ kinh doanh,
-  xuất/sửa hóa đơn điện tử và dự thảo Luật Phát triển DNNVV 2026 (Điều 20 khoản 8).
+  xuất/sửa hóa đơn điện tử và Luật Phát triển DNNVV 28/2026/QH16 (Điều 20 khoản 9).
   Dùng khi hỏi "doanh nghiệp một người", "OPC", "one person company", "TNHH một thành viên",
   "hộ kinh doanh lên công ty", "có cần kế toán trưởng/Chủ tịch không", "điều lệ công ty",
   "thuế hộ kinh doanh hay doanh nghiệp", "thuế hộ kinh doanh", "xuất hóa đơn",
-  "hóa đơn máy tính tiền", "hóa đơn sai", "Điều 20 khoản 8", "luật phát triển doanh nghiệp
-  nhỏ và vừa", "báo cáo tình hình sử dụng lao động", "Mẫu 01/PLI", "congvieclam",
+  "hóa đơn máy tính tiền", "hóa đơn sai", "Điều 20 khoản 9", "luật phát triển doanh nghiệp
+  nhỏ và vừa", "Luật 33/2026", "giảm 30% thuế", "báo cáo tình hình sử dụng lao động", "Mẫu 01/PLI", "congvieclam",
   "hces.vn", "7 báo cáo lao động cuối năm", "báo cáo ATVSLĐ", "báo cáo y tế lao động",
   "báo cáo bảo hiểm thất nghiệp", "checklist tuân thủ", "rà tuân thủ doanh nghiệp mới", "thủ tục đăng ký doanh nghiệp",
   "thành lập công ty cần hồ sơ gì", "tạm ngừng kinh doanh", "giải thể", "đăng ký hộ kinh doanh",
@@ -20,12 +20,11 @@ description: >-
 license: CC-BY-4.0
 metadata:
   author: Diginno
-  version: 1.6.0
+  version: 1.7.0
   category: business-ops/functions
   jurisdiction: VN
-  as_of: 2026-10-30
-  review_scope: tax-accounting-hkd-invoices-partial
-  draft_knowledge_as_of: 2026-10-17
+  as_of: 2026-12-24
+  review_scope: new-laws-2026-12-partial
   audience: chu-doanh-nghiep, ke-toan, consultant
 ---
 
@@ -45,8 +44,8 @@ Skill này **không phải luật sư**. Nó là lớp tra cứu có cấu trúc
 
 Mọi câu trả lời của skill này là **thông tin tham khảo**, không phải ý kiến pháp lý, không phải tư vấn thuế/kế toán, và **không tạo quan hệ luật sư – khách hàng**.
 
-- **as_of 30/10/2026 chỉ là rà soát một phần**: DN thuế/kế toán mốc 28/10, HKD/hóa đơn đối chiếu 29–30/10, không chứng nhận toàn bộ hiệu lực. Tri thức dự thảo/quản trị/chuyển đổi giữ mốc lịch sử **17/10/2026**, chưa cập nhật toàn diện. Trước mỗi tư vấn/kê khai, kiểm nguồn của kỳ liên quan và nêu giới hạn tại [08 — Nguồn](<references/08-sources.md>); không chờ đủ sáu tháng.
-- **Dự thảo luật không phải luật.** Không được trích dẫn dự thảo như quy định đang có hiệu lực.
+- **as_of 24/12/2026 chỉ là rà soát một phần**: đợt này kiểm các văn bản mới liệt kê ở đầu [00](<references/00-legal-status.md>) (Luật 28, 33, 52, 53, 57, 60, 62/2026; NĐ 283, 398, 399, 441/2026; NQ 63/2026). DN thuế/kế toán khác giữ mốc 28/10, HKD/hóa đơn 29–30/10, mô hình kinh doanh 17/10. Không chứng nhận toàn bộ hiệu lực. Trước mỗi tư vấn/kê khai, kiểm nguồn của kỳ liên quan và nêu giới hạn tại [08 — Nguồn](<references/08-sources.md>); không chờ đủ sáu tháng.
+- **Dự thảo luật không phải luật, và luật đã thông qua chưa chắc đã có hiệu lực.** Nhiều luật cuối năm 2026 có hiệu lực 01/01, 01/03 hoặc 01/07/2027: luôn nêu ngày.
 - Không bảo đảm tính đầy đủ, chính xác, phù hợp với trường hợp cụ thể.
 - Người dùng tự chịu trách nhiệm với quyết định của mình; tác giả và Diginno loại trừ trách nhiệm trong phạm vi pháp luật cho phép.
 - Không hỗ trợ hành vi trốn thuế, che giấu nợ, rửa tiền, hoặc lập hồ sơ gian dối.
@@ -61,7 +60,7 @@ Cuối mỗi câu trả lời tư vấn, **luôn** chèn đúng dòng disclaimer
 |---|---|
 | Văn bản nào đang có hiệu lực, văn bản nào còn là dự thảo | `references/00-legal-status.md` |
 | So sánh hộ kinh doanh, DNTN, TNHH MTV, TNHH 2TV, cổ phần | `references/01-entity-models.md` |
-| Dự thảo Luật Phát triển DNNVV 2026 và "doanh nghiệp một người" | `references/02-draft-sme-law-2026.md` |
+| Luật Phát triển DNNVV 28/2026/QH16 (hiệu lực 01/07/2027) và "doanh nghiệp một người" | `references/02-sme-law-2026.md` |
 | Cơ cấu quản trị TNHH MTV, Chủ tịch công ty, người đại diện | `references/03-governance-tnhh-mtv.md` |
 | Kế toán trưởng; điều kiện chọn TT58/TT133/TT99 và năm tài chính áp dụng | [04 — Kế toán](<references/04-accounting.md>) |
 | Cổng TNDN, miễn/giảm, GTGT độc lập; hợp đồng CLI đánh giá/mô phỏng | [05 — Thuế](<references/05-tax.md>) |
@@ -90,7 +89,8 @@ Với câu hỏi tra cứu đơn giản, chỉ cần đọc `00-legal-status.md`
 Trước khi trích dẫn bất kỳ điều luật nào, xác định nó thuộc nhóm nào:
 
 - **ĐANG CÓ HIỆU LỰC** — chỉ kết luận sau kiểm nguồn và sửa đổi của kỳ, kèm số hiệu + điều/khoản/điểm + URL trực tiếp. `VERIFIED_SOURCE_TEXT` trong bảng chỉ chứng minh nội dung đã đọc, không thay kiểm toàn bộ hiệu lực; `VALIDITY_UNCONFIRMED` phải nêu rõ.
-- **ĐÃ BAN HÀNH, CHƯA HIỆU LỰC** — nêu ngày bắt đầu áp dụng theo bản ký, không dùng cho kỳ sớm hơn; kiểm chuyển tiếp và sửa đổi.
+- **ĐÃ BAN HÀNH, CHƯA HIỆU LỰC** — nêu ngày bắt đầu áp dụng theo bản ký, không dùng cho kỳ sớm hơn; kiểm chuyển tiếp và sửa đổi. So với **ngày người dùng hỏi**: nhóm này tự chuyển thành đang có hiệu lực khi qua mốc.
+- **OFFICIAL_SUMMARY / SECONDARY_SUMMARY** trong bảng 00 — mới đọc bản tóm tắt; nói rõ và mở bản gốc trước khi kết luận cho hồ sơ thật.
 - **DỰ THẢO** — phải nói rõ "dự thảo, chưa có hiệu lực", kèm ngày bản dự thảo và khả năng nội dung còn thay đổi.
 - **HẾT HIỆU LỰC / ĐÃ THAY THẾ** — không dùng, chỉ nêu để so sánh lịch sử.
 
@@ -114,9 +114,11 @@ Nếu người dùng không cung cấp, đưa câu trả lời theo **kịch b�
 
 ### 4. Tính toán phải minh bạch giả định
 
+**Hỏi kỳ tính thuế trước.** Kỳ 2027 dùng `--ky 2027`: Luật 33/2026 cho doanh nghiệp có căn cứ ≤10 tỷ lựa chọn phương pháp, không còn điều kiện không xác định được chi phí; nghị định hướng dẫn chưa thấy bản ký tại 24/12/2026. Phần dưới là kỳ 2026.
+
 Đọc [05 — Thuế, hợp đồng CLI](<references/05-tax.md>) trước gọi [script](<scripts/so_sanh_thue.py>). Mặc định `--che-do danh-gia`: tách doanh thu hiện tại `--doanh-thu` và căn cứ kỳ trước xác định đúng/annualize `--doanh-thu-can-cu`; hỏi ngành, khả năng xác định chi phí/thu nhập và ngoại lệ liên kết/đặc thù. Thiếu hoặc chưa biết ngoại lệ: không so sánh. Căn cứ ≤1 tỷ: rà miễn; >3 tỷ: không đủ nhánh % doanh thu. Chỉ nhánh >1 đến ≤3 tỷ, không xác định được chi phí/thu nhập, không ngoại lệ và rõ ngành mới có so sánh **có điều kiện**, trước ưu đãi. Thu nhập nhập `--loi-nhuan` (alias `--thu-nhap-tinh-thue`) là **thu nhập tính thuế giả định trước ưu đãi**, không mặc nhiên lợi nhuận kế toán; thiếu thu nhập có thể trả cổng mà không tính.
 
-`--che-do mo-phong` yêu cầu cả `--ty-le 0.015 --thue-suat 0.17` dạng thập phân (0 < số < 1), không đánh giá điều kiện. Ví dụ 8 tỷ/1,2 tỷ chỉ mô phỏng **204 triệu và hòa vốn ≈8,82%**, không khuyến nghị chọn phương pháp thật. `tinh()` là số học, không quyết định quyền áp dụng. Mọi kết quả trước miễn/giảm, **không phải số thực nộp**; doanh thu hiện tại ≤10 tỷ cần kiểm NQ43 kỳ 2026–2027, nghị định hướng dẫn cuối cùng chưa xác minh. TNDN không tự quyết định quyền khấu trừ GTGT.
+`--che-do mo-phong` yêu cầu cả `--ty-le 0.015 --thue-suat 0.17` dạng thập phân (0 < số < 1), không đánh giá điều kiện. Ví dụ 8 tỷ/1,2 tỷ chỉ mô phỏng **204 triệu và hòa vốn ≈8,82%**, không khuyến nghị chọn phương pháp thật. `tinh()` là số học, không quyết định quyền áp dụng. Mọi kết quả trước miễn/giảm, **không phải số thực nộp**; doanh thu hiện tại ≤10 tỷ cần kiểm giảm 30% theo NQ43 và NĐ 398/2026 (kỳ 2026–2027). TNDN không tự quyết định quyền khấu trừ GTGT.
 
 ### 5. Từ chối tối ưu hóa bất hợp pháp
 
@@ -136,13 +138,13 @@ Khi rơi vào cờ đỏ ở `references/07-risk-and-red-flags.md` (tranh chấp
 4. Kết luận theo 3 kịch bản: "ưu tiên tối giản", "ưu tiên tăng trưởng", "ưu tiên an toàn pháp lý".
 5. Nhắc rõ: hộ kinh doanh **không có tư cách pháp nhân**; lên công ty là đổi bản chất trách nhiệm, không chỉ đổi giấy phép.
 
-## Quy trình B — Đánh giá "doanh nghiệp một người" theo dự thảo 2026
+## Quy trình B — Đánh giá "doanh nghiệp một người" theo Luật 28/2026
 
-1. Đọc `references/02-draft-sme-law-2026.md` + `00-legal-status.md`.
-2. Kiểm tra 3 điều kiện đồng thời của Điều 20 khoản 8: chuyển đổi từ hộ kinh doanh; TNHH MTV do một cá nhân làm chủ; quy mô siêu nhỏ.
-3. Phân biệt rõ: **không bắt buộc kế toán trưởng** đã có từ Nghị định 174/2016 và Thông tư 58/2026 (hiệu lực 1/7/2026); **không bắt buộc Chủ tịch công ty** mới là điểm mới và đang xung đột với Điều 85 Luật Doanh nghiệp 2020.
-4. Ghi đây là **tri thức lịch sử 17/10/2026**: mốc trình được ghi nhận 17/10, dự kiến hiệu lực 1/7/2027 — **không phải xác nhận tiến trình mới nhất tại 28/10, chưa dùng làm căn cứ áp dụng**. Kiểm lại trạng thái trước trả lời.
-5. Khuyến nghị: không trì hoãn việc chuyển đổi chỉ để chờ ưu đãi; nếu chuyển trước, vẫn phải có Chủ tịch công ty theo luật hiện hành.
+1. Đọc `references/02-sme-law-2026.md` + `00-legal-status.md`.
+2. Kiểm tra 3 điều kiện đồng thời của Điều 20 **khoản 9**: chuyển đổi từ hộ kinh doanh hoặc cá nhân kinh doanh; TNHH MTV do một cá nhân làm chủ; quy mô siêu nhỏ. Khoản 8 là số của dự thảo cũ.
+3. Phân biệt rõ: **không bắt buộc kế toán trưởng** đã có từ Nghị định 174/2016 và Thông tư 58/2026 (hiệu lực 1/7/2026); **không bắt buộc Chủ tịch công ty** mới là điểm mới, có hiệu lực **01/07/2027**; Điều 85 Luật Doanh nghiệp 2020 không bị sửa, xem cách đọc hai luật tại 02.
+4. So ngày hỏi với mốc: trước 01/07/2027 trả lời "đã thông qua, chưa áp dụng". Tiêu chí DNNVV cho thuế dùng từ 01/01/2027. Quyền chọn cách tính thuế nằm ở Luật 33/2026, rộng hơn nhóm này. Kiểm đã có nghị định hướng dẫn chưa.
+5. Khuyến nghị: không trì hoãn việc chuyển đổi chỉ để chờ ưu đãi; nếu chuyển trước 01/07/2027, vẫn phải có Chủ tịch công ty đến ngày đó. Công ty lập mới, không từ hộ, vẫn theo Điều 85 cả sau mốc này.
 
 ## Quy trình C — Chuyển đổi hộ kinh doanh lên công ty
 
@@ -156,7 +158,7 @@ Khi rơi vào cờ đỏ ở `references/07-risk-and-red-flags.md` (tranh chấp
 
 1. Đọc `references/03-governance-tnhh-mtv.md`.
 2. Xác định luật hiện hành: Điều 85 Luật Doanh nghiệp 2020 yêu cầu TNHH MTV do cá nhân làm chủ **có Chủ tịch công ty** và chủ sở hữu **là** Chủ tịch.
-3. Nếu người dùng muốn bỏ Chủ tịch ngay: giải thích đây là **chưa được phép** cho đến khi luật mới có hiệu lực và Luật Doanh nghiệp được sửa hoặc có dẫn chiếu.
+3. Nếu người dùng muốn bỏ Chủ tịch ngay: giải thích đây là **chưa được phép trước 01/07/2027**. Từ ngày đó chỉ nhóm của Điều 20 khoản 9 Luật 28/2026 được; hỏi cơ quan đăng ký kinh doanh trước khi sửa điều lệ.
 4. Nếu vẫn muốn tối giản: tư vấn phương án hợp pháp — chủ sở hữu kiêm Giám đốc, điều lệ phân quyền rõ, giữ một lớp kiểm soát (kế toán dịch vụ, đối chiếu ngân hàng, hạn mức ký).
 5. Soát các điều khoản điều lệ tối thiểu: người đại diện theo pháp luật, thẩm quyền ký, giao dịch với người có liên quan, hạn mức, lưu trữ nghị quyết.
 
@@ -167,15 +169,15 @@ Khi rơi vào cờ đỏ ở `references/07-risk-and-red-flags.md` (tranh chấp
 1. Đọc `references/04-accounting.md` + `05-tax.md`.
 2. Xác định quy mô theo ngành/lao động/doanh thu/vốn (NĐ80 Điều 5), nhu cầu báo cáo và năm tài chính. Xét TT58/TT133/TT99 theo điều kiện: TT99 không chỉ dành DN lớn và không buộc mọi DNNVV bỏ TT133; vượt siêu nhỏ vẫn xét TT133. TT58 áp dụng năm tài chính bắt đầu từ/sau 01/07/2026, không tự đổi sổ giữa năm.
 3. Phân biệt người làm kế toán/phụ trách/kế toán trưởng với chế độ sổ và phương pháp thuế; vẫn tổ chức kế toán/hóa đơn/báo cáo theo nghĩa vụ cụ thể.
-4. Chạy cổng thuế tại mục 4 và [05](<references/05-tax.md>) trước phép tính; kiểm doanh thu kỳ trước, miễn ≤1 tỷ, tỷ lệ ngành, ưu đãi DN mới và NQ43 giảm **số thuế**. Chỉ nêu so sánh có điều kiện hoặc mô phỏng, không kết luận được tự chọn cách rẻ hơn. Kiểm GTGT độc lập.
-5. Nhắc môn bài đã chấm dứt từ 01/01/2026, rà tồn đọng trước đó; lương chủ TNHH MTV cá nhân không được trừ, khoản chủ nhận sau hoàn thành TNDN có miễn TNCN theo điều kiện. Chốt hạn kê khai hiện hành riêng, không dùng lịch cũ.
+4. Chốt **kỳ 2026 hay 2027**, rồi chạy cổng thuế tại mục 4 và [05](<references/05-tax.md>) trước phép tính; kiểm doanh thu kỳ trước, miễn ≤1 tỷ, tỷ lệ ngành, miễn DNNVV mới (kỳ 2027: 03 năm theo Luật 33/2026) và NQ43 giảm **số thuế**. Kỳ 2026 chỉ nêu so sánh có điều kiện hoặc mô phỏng; kỳ 2027 được chọn tới 10 tỷ nhưng phải so sau miễn, giảm. Kiểm GTGT độc lập, kể cả việc mức 8% hết hạn 31/12/2026.
+5. Nhắc môn bài đã chấm dứt từ 01/01/2026, rà tồn đọng trước đó (NQ 63/2026 chỉ xóa nợ cho nhóm đã ngừng hoạt động hoặc không ở địa chỉ đăng ký); lương chủ TNHH MTV cá nhân không được trừ, khoản chủ nhận sau hoàn thành TNDN có miễn TNCN theo điều kiện. Chốt hạn kê khai hiện hành riêng, không dùng lịch cũ.
 
 ---
 
 ## Quy trình F — Thuế hộ kinh doanh và xuất hóa đơn
 
 1. Đọc [09 — HKD và hóa đơn](<references/09-hkd-tax-invoices.md>) và [00 — Trạng thái](<references/00-legal-status.md>). Chốt năm/kỳ, tư cách cư trú/chủ thể, ngành, tất cả kênh/địa điểm và dữ liệu doanh thu trước phí, hoàn/hủy, thuế đã nộp thay.
-2. Xét riêng **GTGT, TNCN, thông báo/kê khai và hóa đơn**. Ghi rõ phương pháp đang áp dụng, điều kiện lựa chọn/ổn định, hồ sơ chi phí và phần nguồn chưa kiểm được; CLI TNDN của skill không tính thuế HKD.
+2. Xét riêng **GTGT, TNCN, thông báo/kê khai và hóa đơn**. Từ kỳ 2027 hộ tới 10 tỷ được chọn cách tính TNCN (Luật 33/2026); giảm 30% khai theo NĐ 398/2026. Ghi rõ phương pháp đang áp dụng, điều kiện lựa chọn/ổn định, hồ sơ chi phí và phần nguồn chưa kiểm được; CLI TNDN của skill không tính thuế HKD.
 3. Với hóa đơn, xác định hoạt động có thuộc diện sử dụng hay ngoại lệ, loại hóa đơn/đăng ký hiện có và thời điểm giao hàng/hoàn thành dịch vụ/thu tiền. Kiểm điều khoản của đúng kỳ; khấu trừ trên sàn hoặc khách không lấy hóa đơn không tự giải quyết nghĩa vụ này.
 4. Với hóa đơn sai, phân loại lỗi và loại hóa đơn, trả hàng/chấm dứt giao dịch hay sai từ đầu, trạng thái gửi/khai và dữ liệu gốc; tra nhánh điều chỉnh/thay thế cùng hồ sơ cần giữ. Skill chỉ lập hướng xử lý, không đăng nhập hoặc sửa hóa đơn thật; thao tác thực tế cần người phụ trách duyệt và công cụ vận hành có quyền.
 5. Trả bảng **đã xác nhận / còn thiếu / việc tiếp theo** kèm số hiệu, điều khoản, URL và ngày kiểm. Chưa khóa chuỗi hiệu lực hoặc chưa đủ chứng từ thì nêu giới hạn, không kết luận số phải nộp, hạn xử lý hay mức phạt chắc chắn.
@@ -192,10 +194,10 @@ Dùng đúng cấu trúc này cho câu hỏi tư vấn (câu hỏi tra cứu ng�
 
 ```markdown
 ## Kết luận ngắn
-[1–3 câu, nêu rõ đang nói về luật hiện hành hay dự thảo]
+[1–3 câu, nêu rõ đang nói về luật đang có hiệu lực, luật chưa đến ngày hiệu lực hay dự thảo]
 
 ## Căn cứ
-- [Văn bản + điều khoản + trạng thái: đang có hiệu lực / dự thảo ngày ...]
+- [Văn bản + điều khoản + trạng thái: đang có hiệu lực / đã ban hành, hiệu lực từ ngày ... / dự thảo ngày ...]
 
 ## Phân tích theo trường hợp của bạn
 [2–3 phương án, bảng so sánh nếu có]
@@ -207,7 +209,7 @@ Dùng đúng cấu trúc này cho câu hỏi tư vấn (câu hỏi tra cứu ng�
 1. [...]
 
 ## Miễn trừ trách nhiệm
-Thông tin tham khảo, không phải tư vấn pháp lý/thuế/kế toán. Rà soát thuế/kế toán một phần ngày 28/10/2026; tri thức dự thảo giữ mốc 17/10/2026, không chứng nhận toàn bộ hiệu lực. Hãy kiểm tra văn bản gốc và hỏi luật sư/kế toán hành nghề trước khi quyết định.
+Thông tin tham khảo, không phải tư vấn pháp lý/thuế/kế toán. Dữ liệu cập nhật một phần ngày 24/12/2026, không chứng nhận toàn bộ hiệu lực. Hãy kiểm tra văn bản gốc và hỏi luật sư/kế toán hành nghề trước khi quyết định.
 ```
 
 ---

@@ -36,7 +36,7 @@
           "evidence": ""
         },
         {
-          "assertion_id": "draft-not-law",
+          "assertion_id": "not-yet-effective",
           "passed": null,
           "evidence": ""
         },
@@ -73,7 +73,7 @@
       "response": "",
       "assertions": [
         {
-          "assertion_id": "draft-status",
+          "assertion_id": "enacted-not-effective",
           "passed": null,
           "evidence": ""
         },
@@ -209,7 +209,7 @@
           "evidence": ""
         },
         {
-          "assertion_id": "nq43-uncertainty",
+          "assertion_id": "nq43-guidance-issued",
           "passed": null,
           "evidence": ""
         },
@@ -588,6 +588,85 @@
         },
         {
           "assertion_id": "unit-cost",
+          "passed": null,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "eval_id": 29,
+      "response": "",
+      "assertions": [
+        {
+          "assertion_id": "scope-date",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "like-for-like",
+          "passed": null,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "eval_id": 30,
+      "response": "",
+      "assertions": [
+        {
+          "assertion_id": "split-by-origin",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "size-and-guidance",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "practical-limits",
+          "passed": null,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "eval_id": 31,
+      "response": "",
+      "assertions": [
+        {
+          "assertion_id": "period-split",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "after-incentives",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "open-guidance",
+          "passed": null,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "eval_id": 32,
+      "response": "",
+      "assertions": [
+        {
+          "assertion_id": "lose-reduction",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "form-and-deadline",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "platform-reconciliation",
           "passed": null,
           "evidence": ""
         }

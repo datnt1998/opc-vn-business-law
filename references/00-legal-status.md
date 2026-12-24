@@ -1,6 +1,27 @@
 # 00 — Trạng thái pháp lý và phạm vi kiểm chứng
 
-> **as_of: 30/10/2026 — rà soát một phần:** thuế/kế toán DN mốc 28/10; HKD/hóa đơn đối chiếu 29–30/10, hoàn thiện tài liệu/kiểm thử 31/10. Mốc này không chứng nhận toàn bộ skill còn hiệu lực. Nội dung quản trị, chuyển đổi và dự thảo giữ tri thức lịch sử **17/10/2026**, chưa kiểm lại toàn diện. Trước tư vấn/kê khai phải kiểm văn bản gốc và quan hệ sửa đổi của kỳ liên quan, không chờ đủ sáu tháng.
+> **as_of: 24/12/2026 — rà soát một phần:** đợt 24/12 kiểm các văn bản mới liệt kê ở mục đầu. Các phần khác giữ mốc cũ: thuế/kế toán DN 28/10; HKD/hóa đơn 29–30/10; lao động và đăng ký kinh doanh 05/12; hàng nhập qua sàn 07/12. Mốc này không chứng nhận toàn bộ skill còn hiệu lực. Nội dung mô hình kinh doanh khác giữ tri thức **17/10/2026**, chưa kiểm lại toàn diện. Trước tư vấn/kê khai phải kiểm văn bản gốc và quan hệ sửa đổi của kỳ liên quan, không chờ đủ sáu tháng.
+
+## Cập nhật luật mới — đợt 24/12/2026
+
+Mốc riêng của đợt này, **không nâng ngày kiểm của các phần khác**. Nhãn **OFFICIAL_SUMMARY** = nội dung lấy từ bài giới thiệu trên Cổng Chính phủ, chưa đọc từng chữ bản ký. **SECONDARY_SUMMARY** = số hiệu và hiệu lực có trên nguồn chính thức, chi tiết điều khoản đọc qua cơ sở dữ liệu luật hoặc báo chí. Hai nhãn này phải kiểm bản gốc trước khi làm hồ sơ. Nguồn và giới hạn: [08](<08-sources.md>).
+
+| Văn bản | Trạng thái tại 24/12/2026 | Kết luận dùng được |
+|---|---|---|
+| [Luật 28/2026/QH16](https://xaydungchinhsach.chinhphu.vn/toan-van-luat-phat-trien-doanh-nghiep-nho-va-vua-so-28-2026-qh16-119261216162250569.htm) Phát triển DNNVV | **ĐÃ BAN HÀNH, CHƯA HIỆU LỰC**: 01/07/2027; riêng tiêu chí Điều 4 để hưởng chính sách thuế từ 01/01/2027 | VERIFIED_SOURCE_TEXT (toàn văn chữ trên Cổng Chính phủ). Điều 20 **khoản 9** thay khoản 8 của dự thảo. Chi tiết [02](<02-sme-law-2026.md>). |
+| [Luật 33/2026/QH16](https://xaydungchinhsach.chinhphu.vn/gioi-thieu-luat-so-33-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261220102718305.htm) sửa Luật Thuế TNDN, TNCN, đất phi nông nghiệp | **CHƯA HIỆU LỰC**: 01/01/2027; quyền chọn cách tính thuế áp dụng từ kỳ 2027 | OFFICIAL_SUMMARY, câu chữ đối chiếu qua bản PDF đăng lại. DN và hộ, cá nhân kinh doanh tới 10 tỷ được chọn cách tính; DNNVV miễn TNDN 03 năm từ khi được cấp giấy chứng nhận lần đầu; bãi bỏ khoản 4, 5 Điều 10 NQ198/2025. Chi tiết [05](<05-tax.md>), [09](<09-hkd-tax-invoices.md>). |
+| [NĐ 398/2026/NĐ-CP](https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-398-2026-nd-cp-ve-giam-thue-thu-nhap-ca-nhan-thue-thu-nhap-doanh-nghiep-doi-voi-ca-nhan-va-doanh-nghiep-119261031044659307.htm) hướng dẫn NQ43/2026 | **ĐANG CÓ HIỆU LỰC** từ 29/10/2026, kỳ 2026 và 2027 | VERIFIED_SOURCE_TEXT. Tự xác định số giảm 30% khi khai hoặc tạm nộp nếu dự kiến không quá 10 tỷ. |
+| [NĐ 441/2026/NĐ-CP](https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-441-2026-nd-cp-sua-doi-bo-sung-ve-thue-thu-nhap-doanh-nghiep-119261217103910713.htm) sửa NĐ320/2025 | **ĐANG CÓ HIỆU LỰC** từ 14/12/2026, áp dụng kỳ 2026 | OFFICIAL_SUMMARY. Sửa điều kiện chi phí được trừ và ưu đãi công nghệ; không hướng dẫn quyền chọn 10 tỷ. |
+| [NQ 63/2026/QH16](https://xaydungchinhsach.chinhphu.vn/nghi-quyet-63-2026-qh16-ve-chinh-sach-dac-thu-xu-ly-no-le-phi-mon-bai-va-tien-cham-nop-de-thao-go-kho-khan-cho-nguoi-nop-thue-119261204160628781.htm) xử lý nợ môn bài, tiền chậm nộp | **ĐANG CÓ HIỆU LỰC** 21/11/2026 đến hết 30/06/2028 | OFFICIAL_SUMMARY. Chỉ cho người nộp thuế đã ngừng hoạt động chưa xong chấm dứt mã số thuế, hoặc không hoạt động tại địa chỉ đăng ký, tính đến 23/10/2026. **Không phải xóa nợ chung.** |
+| [Luật 62/2026/QH16](https://vanban.chinhphu.vn/?pageid=27160&docid=220676&classid=1&typegroupid=3) sửa Luật Kế toán, Luật Kiểm toán độc lập | **CHƯA HIỆU LỰC**: 01/03/2027 | SECONDARY_SUMMARY (PDF ký là bản quét). Đổi điều kiện kinh doanh dịch vụ kế toán. Chi tiết [04](<04-accounting.md>). |
+| [NĐ 399/2026/NĐ-CP](https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-399-2026-nd-cp-quy-dinh-muc-luong-toi-thieu-tu-01-01-2027-11926110315241276.htm) lương tối thiểu | **CHƯA HIỆU LỰC**: 01/01/2027, thay NĐ293/2025 | OFFICIAL_SUMMARY. Vùng I 5.700.000; II 5.080.000; III 4.450.000; IV 4.040.000 đồng/tháng. |
+| [Luật 52/2026/QH16](https://xaydungchinhsach.chinhphu.vn/nhung-diem-moi-cua-04-luat-thuoc-linh-vuc-noi-vu-da-duoc-quoc-hoi-thong-qua-119261212075049128.htm) lao động; [53/2026](https://vanban.chinhphu.vn/?pageid=27160&docid=220666) BHXH; [57/2026](https://vanban.chinhphu.vn/?pageid=27160&docid=220671) ATVSLĐ | **CHƯA HIỆU LỰC**: 01/03/2027 | OFFICIAL_SUMMARY cho điểm mới. Thêm 02 ngày nghỉ lễ hưởng lương **27/7 và 24/11**; cho thuê lại lao động chuyển từ cấp phép sang ký quỹ, thông báo. Nghị định hướng dẫn chưa thấy bản ký. |
+| [NĐ 283/2026/NĐ-CP](https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/28/470103-1785229247_v1_1785229756_signed.pdf) xử phạt lao động, BHXH | **ĐANG CÓ HIỆU LỰC** từ 10/09/2026, thay NĐ12/2022 | VERIFIED_SOURCE_TEXT cho Điều 7, 11, 19 khoản 3, 31 khoản 2–3. Mức nêu là của cá nhân, **tổ chức gấp đôi** trừ các điều liệt kê. |
+| [Luật Đấu thầu 60/2026/QH16](https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm) | **CHƯA HIỆU LỰC**: 01/03/2027, thay Luật 22/2023/QH15 | Đã đọc phần liên quan DNNVV (Điều 8, 58, 59). Nghị định hướng dẫn chưa thấy bản ký. |
+| [TT 176/2026/TT-BTC](https://thuvienphapluat.vn/van-ban/Xuat-nhap-khau/Thong-tu-176-2026-TT-BTC-cac-chi-tieu-thong-tin-de-thuc-hien-thu-tuc-hai-quan-theo-Nghi-dinh-417-2026-ND-CP-738504.aspx) (10/12/2026) | **CHƯA HIỆU LỰC**: 01/03/2027 | SECONDARY_SUMMARY. Chỉ tiêu thông tin hải quan theo NĐ417; không đặt ngưỡng miễn thuế mới. |
+| Giảm GTGT 2% theo [NQ204/2025/QH15](https://xaydungchinhsach.chinhphu.vn/thong-qua-nghi-quyet-cua-quoc-hoi-ve-giam-thue-gia-tri-gia-tang-119250617102022144.htm), NĐ174/2025 | **HẾT HẠN 31/12/2026** | Chưa tìm thấy văn bản gia hạn tới 24/12. Từ 01/01/2027 nhóm đang 8% trở lại 10% nếu không có văn bản mới: **kiểm lại ngay trước khi xuất hóa đơn đầu năm**. |
+
+**Còn là dự thảo hoặc chưa thấy bản ký tại 24/12/2026:** nghị định hướng dẫn Luật 28 và Luật 33 (dự thảo Bộ Tài chính công bố đầu tháng 12), nghị định thay NĐ145/2020, nghị định thay NĐ134/2016, thông tư thay TT133 (kế hoạch năm 2027). Không tìm thấy không chứng minh chưa ban hành.
 
 ## Hàng nhập khẩu qua sàn — đợt 07/12/2026
 
@@ -27,8 +48,8 @@ Chuyên đề [12](12-cross-border-ecommerce.md), nguồn tại [08](08-sources.
 | [Luật67/2025/QH15](https://congbao.chinhphu.vn/van-ban/luat-so-67-2025-qh15-45557.htm) | Điều 9 khoản 2 điểm h; Điều 10–11; Điều 18 khoản 4; Điều 19 khoản 1 | VERIFIED_SOURCE_TEXT. Hiệu lực 01/10/2025, áp dụng kỳ TNDN 2025; mức luật định 15%/17%/20% có điều kiện; doanh thu căn cứ kỳ trước; lương chủ TNHH MTV cá nhân không được trừ. |
 | [NĐ320/2025/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-320-2025-nd-cp-46841.htm) | Điều 11 khoản 1–4; Điều 12 khoản 4 | VERIFIED_SOURCE_TEXT. Cách xác định/annualize doanh thu, DN mới, ngoại lệ liên kết; nhánh % doanh thu chỉ cho đối tượng đủ điều kiện, không phải quyền chọn tự do. |
 | [Luật09/2026/QH16](https://congbao.chinhphu.vn/van-ban/luat-so-09-2026-qh16-469536.htm), [NĐ141/2026/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-141-2026-nd-cp-469455.htm) | Luật09 Điều 3, Điều 5 khoản 2; NĐ141 Điều 2–4 | VERIFIED_SOURCE_TEXT. Áp dụng từ 01/01/2026; miễn TNDN ngưỡng tổng doanh thu năm ≤1 tỷ, có cách xác định doanh thu, DN mới và ngoại lệ; không tự kết luận miễn từ doanh thu hiện tại. |
-| [NQ43/2026/QH16](https://vanban.chinhphu.vn/?classid=1&docid=219330&orggroupid=1&pageid=27160) | Điều 1 khoản 2; Điều 2 | VERIFIED_SOURCE_TEXT qua toàn văn chữ Cổng Chính phủ và kiểm hình đủ 2 trang PDF ký ngày truy xuất 28/10; hiệu lực 24/08/2026, kỳ 2026–2027. Giảm **30% số TNDN phải nộp sau ưu đãi**, doanh thu từng năm 2026/2027 ≤10 tỷ, có ngoại lệ chia/tách. **Nghị định hướng dẫn cuối cùng chưa được xác minh**. Không đổi thuế suất luật định. |
-| [NQ198/2025/QH15](https://xaydungchinhsach.chinhphu.vn/nghi-quyet-198-2025-qh15-ve-mot-so-co-che-chinh-sach-dac-biet-phat-trien-kinh-te-tu-nhan-119250517191622422.htm) | Điều 10 khoản 4, khoản 6–7 | Miễn TNDN DNNVV đăng ký lần đầu cần kiểm điều kiện và NĐ20/2026; chấm dứt phương pháp khoán HKD/cá nhân và thu/nộp môn bài từ **01/01/2026**. Nghĩa vụ tồn đọng trước 2026 phải xử lý riêng. |
+| [NQ43/2026/QH16](https://vanban.chinhphu.vn/?classid=1&docid=219330&orggroupid=1&pageid=27160) | Điều 1 khoản 2; Điều 2 | VERIFIED_SOURCE_TEXT qua toàn văn chữ Cổng Chính phủ và kiểm hình đủ 2 trang PDF ký ngày truy xuất 28/10; hiệu lực 24/08/2026, kỳ 2026–2027. Giảm **30% số TNDN phải nộp sau ưu đãi**, doanh thu từng năm 2026/2027 ≤10 tỷ, có ngoại lệ chia/tách. Nghị định hướng dẫn: **NĐ 398/2026** (xem đợt 24/12). Không đổi thuế suất luật định. |
+| [NQ198/2025/QH15](https://xaydungchinhsach.chinhphu.vn/nghi-quyet-198-2025-qh15-ve-mot-so-co-che-chinh-sach-dac-biet-phat-trien-kinh-te-tu-nhan-119250517191622422.htm) | Điều 10 khoản 4, khoản 6–7 | Miễn TNDN DNNVV đăng ký lần đầu cần kiểm điều kiện và NĐ20/2026; **khoản 4 và 5 bị bãi bỏ từ 01/01/2027** (Luật 33/2026 Điều 4 khoản 5), thay bằng khoản 14b Điều 4 Luật TNDN; chấm dứt phương pháp khoán HKD/cá nhân và thu/nộp môn bài từ **01/01/2026**. Nghĩa vụ tồn đọng trước 2026 phải xử lý riêng. |
 | [NĐ253/2026/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-253-2026-nd-cp-469959.htm) | Điều 39, Điều 69 | VERIFIED_SOURCE_TEXT trong bằng chứng bổ sung; hiệu lực 01/07/2026. Miễn TNCN cho khoản chủ DNTN/cá nhân chủ TNHH MTV VN nhận sau khi DN hoàn thành nghĩa vụ TNDN; không áp chung thuế đầu tư vốn 5%. |
 
 ## HKD/hóa đơn: bổ sung nguồn 29–30/10/2026
@@ -39,7 +60,7 @@ Chi tiết nhánh áp dụng tại [09 — HKD và hóa đơn](<09-hkd-tax-invoi
 |---|---|---|
 | [NĐ68/2026/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-68-2026-nd-cp-469047.htm) + [NĐ141/2026/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-141-2026-nd-cp-469455.htm) | NĐ68 Điều 3–6, Điều 8; NĐ141 Điều 1, Điều 3 | Ngưỡng 500 triệu tại các vị trí liệt kê được thay bằng 1 tỷ, áp dụng từ 01/01/2026; phân biệt TNCN theo doanh thu/thu nhập, ổn định phương pháp, chi phí và nghĩa vụ thông báo. Không dùng thủ tục đầu năm làm mặc định sau 01/07 khi chưa kiểm NĐ252/TT89. |
 | [Luật109/2025/QH15](https://congbao.chinhphu.vn/van-ban/luat-so-109-2025-qh15-468671.htm) + Luật09/2026/QH16 | Luật109 Điều 7; Luật09 Điều 1, Điều 5 khoản 2 | TNCN cá nhân cư trú kinh doanh, khác TNDN DN; kiểm ngưỡng Chính phủ quy định, ngành và nhánh cho thuê riêng. |
-| NQ43/2026/QH16 | Điều 1 khoản 1; Điều 2 | Giảm 30% số TNCN phải nộp 2026–2027 từ kinh doanh của cá nhân cư trú doanh thu từng năm ≤10 tỷ; không giảm GTGT/thuế suất. Chưa khóa nghị định hướng dẫn cuối cùng. |
+| NQ43/2026/QH16 | Điều 1 khoản 1; Điều 2 | Giảm 30% số TNCN phải nộp 2026–2027 từ kinh doanh của cá nhân cư trú doanh thu từng năm ≤10 tỷ; không giảm GTGT/thuế suất. Hướng dẫn: NĐ 398/2026 Điều 2 (đợt 24/12). |
 | [NĐ254/2026/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-254-2026-nd-cp-469957.htm) | Điều 4, 6–9, 43–44; Phụ lục mục 4, 9 | Quy định hiệu lực 01/07/2026; Điều 43 khoản 2 chấm dứt NĐ123/2020, NĐ70/2025 và **Điều 1** NĐ41/2022. Ngưỡng **trên** 1 tỷ, loại/đăng ký hóa đơn, ngoại lệ và thời điểm là các câu hỏi riêng. |
 | [TT91/2026/TT-BTC](https://congbao.chinhphu.vn/van-ban/thong-tu-so-91-2026-tt-btc-470171.htm) | Điều 10, 24–25 | Quy định hiệu lực 01/07/2026. Sai ban đầu, sai máy tính tiền, trả hàng và khai bổ sung không cùng một nhánh; không kết luận hủy hàng loạt hoặc cùng một hạn xử lý cho mọi lỗi. |
 | NĐ252/2026/NĐ-CP | Điều 10 khoản 9; Điều 11 khoản 1; Điều 74 khoản 1, khoản 3 điểm d | Hiệu lực 01/07/2026, thay NĐ117/2025; thời hạn HKD tiếp tục dẫn NĐ68 và nhánh dưới ngưỡng không tự được miễn mọi hồ sơ. Chỉ đối chiếu các điều khoản chỉ ra, chưa kiểm toàn bộ cơ chế sàn/hoàn. |
@@ -56,7 +77,7 @@ Chi tiết tại [10 — Báo cáo sử dụng lao động](<10-labor-usage-repo
 | NĐ145/2020/NĐ-CP, sửa bởi NĐ35/2022/NĐ-CP | NĐ145 Điều 4 (sửa bởi khoản 1 Điều 73 NĐ35); Mẫu 01/PLI Phụ lục I | VALIDITY_UNCONFIRMED. Báo cáo định kỳ 6 tháng, trước 05/06 và 05/12. Dẫn tại CV 8865/SNV-VLATLĐ; chưa đối chiếu bản gốc và chuỗi sửa đổi sau 2022. |
 | CV 8865/SNV-VLATLĐ ngày 17/11/2026 (Sở Nội vụ Hà Nội) | Toàn văn (văn bản hành chính) | Đã đọc bản PDF do UBND phường chuyển. Chỉ áp dụng kỳ cuối 2026 tại Hà Nội: kênh congvieclam.hanoi.gov.vn, file ký số hoặc scan ký đóng dấu, sửa được trước hạn. Không phải văn bản quy phạm. |
 | Thông báo Trung tâm Dịch vụ việc làm Hà Nội ngày 26/11/2026 | Hướng dẫn kênh chuyên trách hces.vn | Đã đọc trên congvieclam.hanoi.gov.vn. hces.vn là kênh chính thức chạy song song, đăng nhập MST + email + SĐT. |
-| NĐ283/2026/NĐ-CP | Điểm c khoản 2 Điều 11 (mức phạt không báo cáo) | VALIDITY_UNCONFIRMED. Mức 5–10 triệu đồng chỉ được dẫn tại chú thích CV 8865; chưa đọc bản gốc, chưa xác định mức cho tổ chức. |
+| NĐ283/2026/NĐ-CP | Điểm c khoản 2 Điều 11 (mức phạt không báo cáo) | VERIFIED_SOURCE_TEXT (đọc bản Công báo 24/12). Cá nhân, hộ kinh doanh 5–10 triệu đồng; **tổ chức gấp đôi, 10–20 triệu đồng** (Điều 7 khoản 1, 3). |
 | CV 1804/BHXH-QLT | Mã số BHXH = số định danh cá nhân từ 01/08/2025 | VALIDITY_UNCONFIRMED. Dẫn qua hướng dẫn kê khai; chưa đọc bản gốc. |
 
 ## Lao động: bộ báo cáo lao động cuối năm — đợt 05/12/2026
@@ -70,7 +91,7 @@ Chi tiết tại [11 — Báo cáo lao động cuối năm](<11-year-end-labor-r
 | TT 19/2016/TT-BYT | Điều 10; Phụ lục 8 | VALIDITY_UNCONFIRMED. Báo cáo y tế lao động kỳ năm 2026 (trước 10/01/2027); hết hiệu lực từ 15/01/2027. |
 | [TT 58/2026/TT-BYT](https://vanban.chinhphu.vn) ngày 30/11/2026 | Điều 17 khoản 2; Điều 19; Điều 20; Mẫu 01 Phụ lục VII | Đã đọc bản PDF trên cổng văn bản Chính phủ (ký số 03/12/2026). Hiệu lực 15/01/2027, thay TT 19/2016. Báo cáo năm gửi cơ quan y tế cấp tỉnh trước 15/01 năm sau. Chỉ đọc các điều trên. |
 | Luật Việc làm và nghị định hướng dẫn | Thông báo biến động lao động; báo cáo tham gia BHTN | VALIDITY_UNCONFIRMED. Biến động chỉ khi tăng/giảm từ 50 người; BHTN trước 15/01. Chưa kiểm số hiệu nghị định hướng dẫn hiện hành. |
-| NĐ 283/2026/NĐ-CP | Các điều về xử phạt báo cáo lao động, ATVSLĐ | VALIDITY_UNCONFIRMED. Mức phạt chỉ dẫn qua bài tổng hợp; không trích cho khách khi chưa kiểm bản gốc. |
+| NĐ 283/2026/NĐ-CP | Các điều về xử phạt báo cáo lao động, ATVSLĐ | VERIFIED_SOURCE_TEXT cho Điều 31 khoản 2, 3 và Điều 19 khoản 3 (24/12). Mức cho báo cáo biến động lao động và BHTN chưa tìm thấy trong phần đã đọc: VALIDITY_UNCONFIRMED. |
 
 ## Đăng ký doanh nghiệp, hộ kinh doanh — đợt 05/12/2026
 
@@ -95,13 +116,12 @@ Bảng dưới là **đầu mối tra cứu**, không phải xác nhận hiệu 
 | Luật GTGT 48/2024/QH15 và văn bản sửa đổi | Điều kiện khấu trừ/trực tiếp độc lập với TNDN; chưa audit toàn bộ GTGT 2026 |
 | Luật BHXH 41/2024/QH15 | Đối tượng và nghĩa vụ BHXH; kiểm hướng dẫn |
 | NĐ01/2021/NĐ-CP được tài liệu cũ dẫn | **Chỉ là dẫn chiếu lịch sử**: phải tra văn bản đăng ký doanh nghiệp thay thế/sửa đổi, không dùng bản này làm mặc định hiện hành |
-| Luật Đấu thầu 22/2023/QH15 | Ưu đãi DNNVV trong mua sắm công; kiểm sửa đổi |
+| Luật Đấu thầu 22/2023/QH15 | Ưu đãi DNNVV trong mua sắm công; bị Luật 60/2026/QH16 thay từ 01/03/2027 |
 
-## Dự thảo: bảo toàn mốc lịch sử, không nâng thành luật
+## Từ dự thảo thành luật: điều gì đã đổi
 
-- **DRAFT_ONLY — tri thức ngày 17/10/2026:** dự thảo Luật Phát triển DNNVV, bản đầy đủ lần 2 **28/08/2026**, Điều 20 khoản 8; bản trình 17/10 được ghi nhận 4 chương, 35 điều nhưng tài liệu lịch sử chưa có toàn văn. Dự kiến hiệu lực 01/07/2027 **không phải ngày hiệu lực đã được xác nhận**. Không xác nhận đây vẫn là bản mới nhất tại 28/10.
-- Dự án sửa Luật Kế toán/Kiểm toán độc lập và dự án sửa các luật thuế được ghi nhận ngày 17/10: chưa cập nhật tiến trình. Không nhầm các dự án này với Luật09/2026 đã ban hành.
-- Quyền bỏ Chủ tịch công ty trong dự thảo **chưa dùng được để sửa điều lệ**. Tra trạng thái hiện hành và sửa đổi Điều 85 trước khi làm hồ sơ.
+- Các bản 1.0–1.6 của skill dẫn **dự thảo** Luật Phát triển DNNVV ngày 28/08/2026. Luật đã thông qua là **28/2026/QH16**; nội dung "doanh nghiệp một người" nằm ở Điều 20 **khoản 9**, không phải khoản 8. Bảng đối chiếu tại [02](<02-sme-law-2026.md>).
+- Quyền không có Chủ tịch công ty **chỉ dùng từ 01/07/2027** và chỉ cho nhóm đủ ba điều kiện. Trước ngày đó không dùng để sửa điều lệ.
 - Ngoại lệ không bắt buộc kế toán trưởng cho siêu nhỏ đã có tại NĐ174 Điều 20, TT58 Điều 3 khoản 2; **kỳ áp dụng chế độ sổ TT58** là câu hỏi riêng tại Điều 12.
 
 ## Cổng kiểm chứng trước khi trích dẫn

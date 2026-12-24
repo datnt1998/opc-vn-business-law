@@ -1,13 +1,13 @@
 # 10 — Báo cáo tình hình sử dụng lao động (Mẫu 01/PLI)
 
-> **as_of 05/12/2026 — rà soát một phần, tập trung Hà Nội kỳ cuối năm 2026.** Mốc này không chứng nhận hiệu lực toàn bộ văn bản. Căn cứ nghị định ở đây được dẫn qua công văn hướng dẫn của Sở Nội vụ Hà Nội. Đợt này **chưa đọc lại bản gốc nghị định** (nhãn VALIDITY_UNCONFIRMED, xem [00](<00-legal-status.md>) và [08](<08-sources.md>)). Trước mỗi kỳ, đọc công văn mới nhất của Sở Nội vụ nơi đặt trụ sở.
+> **as_of 05/12/2026 — rà soát một phần, tập trung Hà Nội kỳ cuối năm 2026.** Mốc này không chứng nhận hiệu lực toàn bộ văn bản. Căn cứ nghị định ở đây được dẫn qua công văn hướng dẫn của Sở Nội vụ Hà Nội. Đợt 05/12 **chưa đọc lại bản gốc NĐ 145 và NĐ 35** (nhãn VALIDITY_UNCONFIRMED; riêng mức phạt tại NĐ 283 đã đọc bản Công báo ngày 24/12, xem [00](<00-legal-status.md>) và [08](<08-sources.md>)). Trước mỗi kỳ, đọc công văn mới nhất của Sở Nội vụ nơi đặt trụ sở.
 
 Checklist thao tác và mẫu hồ sơ lưu trữ: [assets/checklist-bao-cao-su-dung-lao-dong.md](<../assets/checklist-bao-cao-su-dung-lao-dong.md>).
 
 ## 1. Báo cáo gì, ai phải nộp
 
 - **Nội dung:** danh sách người lao động làm việc theo hợp đồng lao động (HĐLĐ) tại thời điểm báo cáo, theo **Mẫu số 01/PLI Phụ lục I Nghị định 145/2020/NĐ-CP**.
-- **Căn cứ:** Điều 4 NĐ 145/2020/NĐ-CP, đã sửa bởi khoản 1 Điều 73 NĐ 35/2022/NĐ-CP. Căn cứ này được dẫn tại CV 8865/SNV-VLATLĐ ngày 17/11/2026 của Sở Nội vụ Hà Nội. *VALIDITY_UNCONFIRMED: chưa đọc lại bản gốc trong đợt này.*
+- **Căn cứ:** Điều 4 NĐ 145/2020/NĐ-CP, đã sửa bởi khoản 1 Điều 73 NĐ 35/2022/NĐ-CP. Căn cứ này được dẫn tại CV 8865/SNV-VLATLĐ ngày 17/11/2026 của Sở Nội vụ Hà Nội. *VALIDITY_UNCONFIRMED: chưa đọc lại bản gốc. Nghị định thay NĐ 145 mới thấy ở dạng dự thảo tại 24/12/2026; kiểm lại trước kỳ 05/06/2027.*
 - **Đối tượng:** người sử dụng lao động có NLĐ theo HĐLĐ. Doanh nghiệp một người chỉ có chủ sở hữu, không ký HĐLĐ với ai: **đọc công văn địa phương** trước khi kết luận được miễn. Đừng suy từ việc chủ sở hữu có đóng BHXH.
 - **Không nhầm với:** báo cáo tiền lương, thưởng Tết (theo công văn tỉnh/phường); thông báo biến động lao động (chỉ khi tăng hoặc giảm từ 50 người, Mẫu 33); báo cáo ATVSLĐ, TNLĐ, y tế lao động, BHTN hằng năm (hạn đầu tháng 1).
 
@@ -57,11 +57,17 @@ Hà Nội kỳ cuối 2026: hệ thống cho **sửa trước hạn và lấy b�
 
 **Nộp qua Google Form hoặc email cá nhân của nhân viên:** khi nhân viên nghỉ việc, bằng chứng đi theo họ. Hãy dùng kênh và tài khoản của doanh nghiệp, lưu biên nhận ngay.
 
-## 7. Mức phạt — chưa đối chiếu văn bản gốc
+## 7. Mức phạt — đã đối chiếu bản Công báo ngày 24/12/2026
 
-- CV 8865/SNV-VLATLĐ dẫn **điểm c khoản 2 Điều 11 NĐ 283/2026/NĐ-CP**: không báo cáo bị phạt **5–10 triệu đồng**. Danh sách đơn vị chậm hoặc không nộp được dùng làm căn cứ khi thanh tra.
-- Một số trang tổng hợp của bên thứ ba ghi mức cho tổ chức là 10–20 triệu, lý giải là tổ chức bị phạt gấp đôi cá nhân.
-- **Chưa đọc NĐ 283/2026 gốc.** Không trích mức phạt cho khách khi chưa kiểm văn bản.
+[NĐ 283/2026/NĐ-CP](https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/28/470103-1785229247_v1_1785229756_signed.pdf), hiệu lực 10/09/2026, thay NĐ 12/2022/NĐ-CP:
+
+| Hành vi | Cá nhân, hộ kinh doanh | Doanh nghiệp, tổ chức |
+|---|---|---|
+| Không báo cáo tình hình thay đổi về lao động (Điều 11 khoản 2 điểm c) | 5–10 triệu đồng | **10–20 triệu đồng** |
+
+- Cách tính: Điều 7 khoản 1 ghi mức phạt trong nghị định là mức của cá nhân, tổ chức bị phạt gấp đôi, trừ các điều được liệt kê; Điều 11 không nằm trong danh sách trừ. Khoản 3 cho hộ kinh doanh theo mức cá nhân.
+- CV 8865/SNV-VLATLĐ dẫn đúng điểm này cho báo cáo 6 tháng. Danh sách đơn vị chậm hoặc không nộp được dùng làm căn cứ khi thanh tra.
+- Đây là khung phạt, không phải mức chắc chắn cho một hồ sơ. Tình tiết và thẩm quyền do cơ quan xử phạt quyết định.
 
 ## 8. Bẫy đã gặp
 
