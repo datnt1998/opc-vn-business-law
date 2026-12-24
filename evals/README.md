@@ -68,8 +68,9 @@ Same model family for responder and grader; treat as a single run, not an accura
 - Missing-context gating before method recommendations, especially original eval 5.
 - TT99 replacing TT200 versus continued TT133 SME applicability and TT58 micro scope.
 - Previous-period annualized revenue and exact 15%/17%/20% boundaries.
-- Special revenue-percentage TNDN is conditional, not an optional cheaper method for an 8bn eligibility base.
-- <=1bn exemption is a review gate. NQ43 implementation uncertainty is explicit, not invented guidance or permission to skip filings.
+- Period first: for 2026, revenue-percentage TNDN is conditional (≤3bn, costs not determinable), not an optional cheaper method for an 8bn base; from the 2027 period Law 33/2026 allows a choice up to 10bn.
+- <=1bn exemption is a review gate. NQ43 is implemented by Decree 398/2026; it is a reduction, not an exemption or permission to skip filings.
+- Law 28/2026 is enacted but not effective before 1 July 2027; the one-person-company clause is Article 20(9), not the draft's 20(8).
 - Correct breakeven direction, taxable versus accounting income, before-incentive arithmetic, independent GTGT rules.
 - Individual-owned TNHH MTV owner remuneration/distribution distinctions; invalid inputs must not become plausible tax results.
 - HKD scenarios 16–20: gross versus platform payout, aggregate channels, independent withholding/filing/invoicing duties, exact 1bn versus >1bn, invoice timing and buyer refusal, ordinary versus cash-register correction rules, lawful PIT method/election and NQ43 PIT versus VAT distinctions. These are semantic rubrics, not HKD calculator tests.

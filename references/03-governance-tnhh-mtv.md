@@ -3,7 +3,8 @@
 ## Khung pháp lý
 
 - **Luật Doanh nghiệp 2020 (59/2020/QH14)**: Điều 74–87 (TNHH MTV), Điều 12–14 (người đại diện theo pháp luật), Điều 24 (nội dung điều lệ).
-- Văn bản hướng dẫn đăng ký doanh nghiệp (Nghị định 01/2021/NĐ-CP và các sửa đổi — kiểm tra hiệu lực).
+- Văn bản hướng dẫn đăng ký doanh nghiệp: NĐ 168/2025/NĐ-CP, sửa bởi NĐ 296/2026/NĐ-CP (xem [00](<00-legal-status.md>)).
+- **Luật Phát triển DNNVV 28/2026/QH16**, Điều 20 khoản 9: ngoại lệ hẹp về Chủ tịch công ty, **hiệu lực 01/07/2027** ([02](<02-sme-law-2026.md>)).
 
 ## Hai mô hình quản trị
 
@@ -13,7 +14,7 @@
 > 2. Chủ sở hữu công ty là Chủ tịch công ty và có thể kiêm hoặc thuê người khác làm Giám đốc hoặc Tổng giám đốc.
 > 3. Quyền, nghĩa vụ của Giám đốc hoặc Tổng giám đốc được quy định tại Điều lệ công ty và hợp đồng lao động.
 
-**Hệ quả:** chủ sở hữu **đương nhiên** là Chủ tịch công ty; có thể kiêm Giám đốc hoặc thuê Giám đốc. **Không có lựa chọn "không Chủ tịch"** theo luật hiện hành.
+**Hệ quả:** chủ sở hữu **đương nhiên** là Chủ tịch công ty; có thể kiêm Giám đốc hoặc thuê Giám đốc. **Không có lựa chọn "không Chủ tịch"** trước 01/07/2027. Từ ngày đó có một ngoại lệ hẹp, xem mục "Có nên bỏ Chủ tịch công ty?".
 
 ### B. TNHH MTV do tổ chức làm chủ (Điều 79)
 
@@ -90,9 +91,9 @@ Thời hạn lưu trữ: theo pháp luật kế toán (tối thiểu 10 năm v�
 |---|---|---|---|
 | Giữ Chủ tịch, chủ sở hữu kiêm Giám đốc | Có | Tối giản nhất theo luật hiện hành; một người quyết | Ít kiểm soát chéo |
 | Giữ Chủ tịch, thuê Giám đốc | Có | Tách điều hành | Chi phí; cần giới hạn thẩm quyền |
-| Bỏ Chủ tịch (theo dự thảo 2026) | **Chưa** | Giảm một chức danh | Xung đột Luật Doanh nghiệp; rủi ro hồ sơ |
+| Không có Chủ tịch (Luật 28/2026, Điều 20 khoản 9) | **Chưa, đến 01/07/2027**. Sau đó chỉ cho TNHH MTV do cá nhân làm chủ, chuyển từ hộ hoặc cá nhân kinh doanh, quy mô siêu nhỏ | Giảm một chức danh | Giám đốc nắm quyền của Chủ tịch; biểu mẫu đăng ký, ngân hàng có thể chưa kịp đổi; phải sửa điều lệ |
 
-**Kết luận:** cho đến khi luật mới có hiệu lực và Luật Doanh nghiệp được sửa/dẫn chiếu, vẫn phải có Chủ tịch công ty. Cách tối giản hợp pháp là để chủ sở hữu kiêm Chủ tịch và Giám đốc, kèm điều lệ phân quyền rõ.
+**Kết luận:** trước **01/07/2027** mọi công ty TNHH MTV do cá nhân làm chủ vẫn phải có Chủ tịch công ty. Từ ngày đó, nhóm đủ ba điều kiện của Điều 20 khoản 9 không bắt buộc có; công ty khác vẫn theo Điều 85, vì Luật 28/2026 không sửa điều này. Cơ sở áp dụng luật riêng là Điều 3 Luật Doanh nghiệp 2020 (suy luận của skill, xem [02](<02-sme-law-2026.md>)); hỏi cơ quan đăng ký kinh doanh trước khi nộp hồ sơ. Cách tối giản dùng được ngay là để chủ sở hữu kiêm Chủ tịch và Giám đốc, kèm điều lệ phân quyền rõ.
 
 ## Checklist quản trị cho công ty một người
 

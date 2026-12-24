@@ -2,7 +2,7 @@
 
 > **Thông tin tham khảo, không phải tư vấn pháp lý.** Cột "Văn bản để tra" chỉ là **đầu mối tìm kiếm** (VALIDITY_UNCONFIRMED). Trước khi kết luận, phải đọc bản đang có hiệu lực, kể cả các văn bản sửa đổi, tại thời điểm rà. Chuẩn kiểm chứng xem [00 — Trạng thái pháp lý](<../references/00-legal-status.md>) và [08 — Nguồn](<../references/08-sources.md>). Mục nào quan trọng hoặc chưa rõ thì hỏi kế toán dịch vụ hoặc luật sư.
 >
-> Khung chủ đề tham khảo cách chia nhóm của một checklist cộng đồng. Toàn bộ câu hỏi, cột hồ sơ và bài học do người duy trì skill viết lại từ kinh nghiệm vận hành. as_of: 05/12/2026.
+> Khung chủ đề tham khảo cách chia nhóm của một checklist cộng đồng. Toàn bộ câu hỏi, cột hồ sơ và bài học do người duy trì skill viết lại từ kinh nghiệm vận hành. as_of: 05/12/2026; ngày 24/12/2026 cập nhật mục 15, 21, 28, 29, 48, 61 và lịch năm 2027.
 
 **Dùng trên Lark Base:** [Template — Checklist tuân thủ doanh nghiệp mới](https://due-tmdt46k.sg.larksuite.com/base/QgygbUHdcasUbJsBOk5lwJicgnX). Mở link, bấm **•••** → **Tạo bản sao** để có bản riêng rồi mới điền; không cần quyền sửa bản gốc. Template có đủ 85 mục, 10 nhóm, ưu tiên gợi ý P0/P1/P2, cột *Kinh nghiệm thực tế* cho 54 mục, lịch năm, 15 văn bản mới kèm mức kiểm, bảng việc cần làm và bảng hồ sơ chứng từ liên kết sẵn, tiến độ tự tính theo nhóm.
 
@@ -44,7 +44,7 @@
 | 12 | Danh mục hồ sơ lưu trữ | Có một trang mục lục ghi loại hồ sơ, nơi lưu, người giữ và thời hạn lưu không? | Lập một lần, cập nhật khi đóng sổ năm | Luật Kế toán; thời hạn lưu theo từng loại | Bản mục lục có ngày cập nhật |
 | 13 | Bàn giao khi kế toán, nhân sự nghỉ việc | Người nghỉ đã bàn giao tài liệu, tài khoản, chữ ký số, công việc dở dang chưa? Có biên bản ký hai bên không? | Mỗi lần có người nghỉ | Bộ luật Lao động (chấm dứt HĐ); quy chế nội bộ | Biên bản bàn giao công việc và tài sản có chữ ký |
 | 14 | Sao lưu dữ liệu kế toán, hoá đơn điện tử | Dữ liệu phần mềm kế toán và XML hoá đơn được sao lưu ở đâu? Đã thử khôi phục một kỳ cũ chưa? | Sao lưu tự động theo tuần/tháng; mỗi năm thử lấy lại một kỳ cũ | Luật Kế toán; quy định hoá đơn điện tử | Nhật ký sao lưu; biên bản thử khôi phục |
-| 15 | Lệ phí môn bài các năm trước | Còn nợ lệ phí môn bài của các năm trước 2026 không? (Môn bài đã bãi bỏ từ năm 2026; nợ cũ xử lý riêng) | Một lần | Nghị quyết bãi bỏ lệ phí môn bài; xem [00](<../references/00-legal-status.md>) | Ảnh tra cứu nghĩa vụ trên cổng thuế |
+| 15 | Lệ phí môn bài các năm trước | Còn nợ lệ phí môn bài của các năm trước 2026 không? (Môn bài đã bãi bỏ từ năm 2026; nợ cũ xử lý riêng. NQ 63/2026 chỉ xóa nợ cho đơn vị đã ngừng hoặc không hoạt động tại địa chỉ đăng ký) | Một lần | NQ 198/2025; NQ 63/2026; xem [00](<../references/00-legal-status.md>) | Ảnh tra cứu nghĩa vụ trên cổng thuế |
 
 ## 3. Thuế
 
@@ -57,15 +57,15 @@ Chi tiết TNDN/GTGT: [05 — Thuế](<../references/05-tax.md>). Hộ kinh doan
 | 18 | Tạm nộp TNDN theo quý | Đã tạm nộp đủ tỷ lệ theo quy định chưa? Nếu được miễn, đã có xác nhận căn cứ chưa? | Mỗi quý | Luật Thuế TNDN; Luật Quản lý thuế | Giấy nộp tiền hoặc văn bản xác nhận miễn |
 | 19 | Quyết toán TNDN và báo cáo tài chính năm | Có lịch chốt số liệu, nộp BCTC và quyết toán trước hạn chưa? Ai ký? | Hằng năm | Luật Kế toán; Luật Quản lý thuế; xem [04](<../references/04-accounting.md>), [05](<../references/05-tax.md>) | BCTC và tờ khai quyết toán đã nộp, có biên nhận |
 | 20 | Quyết toán TNCN năm | Công ty có trả lương trong năm không? Có phải quyết toán thay người lao động không? Ai đã đăng ký người phụ thuộc? | Hằng năm | Luật Thuế TNCN; nghị định hướng dẫn | Tờ khai quyết toán; giấy uỷ quyền quyết toán của NLĐ (nếu có) |
-| 21 | Thuế suất TNDN áp dụng | Năm nay áp dụng thuế suất nào, theo doanh thu năm trước hay điều kiện khác? | Đầu mỗi năm | [05 — Thuế](<../references/05-tax.md>); công cụ `scripts/so_sanh_thue.py` | Ghi chú căn cứ có ngày; xác nhận của kế toán |
+| 21 | Thuế suất TNDN áp dụng | Năm nay áp dụng thuế suất nào, theo doanh thu năm trước hay điều kiện khác? Từ kỳ 2027, doanh thu không quá 10 tỷ: đã so hai cách tính (trên thu nhập, theo % doanh thu) sau miễn giảm chưa? | Đầu mỗi năm | [05 — Thuế](<../references/05-tax.md>); công cụ `scripts/so_sanh_thue.py` | Ghi chú căn cứ có ngày; xác nhận của kế toán |
 | 22 | Thanh toán không dùng tiền mặt | Các khoản chi trên ngưỡng có chứng từ chuyển khoản từ tài khoản công ty không? Có khoản nào trả từ tài khoản cá nhân không? | Từng khoản chi | Điều kiện khấu trừ GTGT đầu vào và chi phí được trừ TNDN | Uỷ nhiệm chi hoặc sao kê đối chiếu từng hoá đơn |
 | 23 | Thuế nhà thầu với nhà cung cấp nước ngoài | Công ty có trả tiền cho nhà cung cấp nước ngoài (quảng cáo, phần mềm, máy chủ) không? Bên nào phải kê khai thuế nhà thầu? | Rà một lần, sau đó theo từng lần trả | Văn bản hướng dẫn thuế nhà thầu hiện hành; Luật Quản lý thuế | Danh sách nhà cung cấp nước ngoài và số đã trả; tờ khai thuế nhà thầu nếu phải nộp |
 | 24 | Dịch vụ số mua từ nhà cung cấp nước ngoài đã đăng ký thuế | Nhà cung cấp đã đăng ký thuế tại Việt Nam chưa? Có lấy được chứng từ hợp lệ để tính chi phí không? | Khi thêm nhà cung cấp | Luật Quản lý thuế (nhà cung cấp nước ngoài qua cổng thông tin điện tử) | Ảnh tra cứu tình trạng đăng ký; hoá đơn/chứng từ nhận được |
 | 25 | Khấu trừ thuế khi trả cho cá nhân không ký HĐLĐ | Trả cộng tác viên, freelancer thì có hợp đồng, có khấu trừ TNCN đúng ngưỡng, có cam kết thu nhập (nếu áp dụng) không? | Từng lần chi trả | Luật Thuế TNCN; hướng dẫn khấu trừ | Hợp đồng; chứng từ khấu trừ; bảng kê |
 | 26 | Thuế khi chia lợi nhuận cho chủ sở hữu | Khi chia lợi nhuận, đã có quyết định chia và xác định đúng nghĩa vụ TNCN chưa? | Khi chia | Luật Thuế TNCN; xem [00](<../references/00-legal-status.md>) (NĐ253/2026) | Quyết định chia lợi nhuận; chứng từ chi |
 | 27 | Giao dịch với công ty liên quan | Chủ sở hữu có công ty khác giao dịch với công ty này không? Có thuộc diện kê khai giao dịch liên kết không? | Cùng kỳ quyết toán | Nghị định về quản lý thuế với giao dịch liên kết | Danh sách bên liên quan; phụ lục kê khai nếu thuộc diện |
-| 28 | Thuế suất GTGT từng sản phẩm, dịch vụ | Mỗi loại dịch vụ đang xuất hoá đơn chịu thuế suất nào? Có bảng tra để người xuất hoá đơn dùng chung không? | Lập một lần; rà khi thêm dịch vụ hoặc luật đổi | Luật Thuế GTGT và nghị định hướng dẫn | Bảng thuế suất có căn cứ và ngày rà |
-| 29 | Ưu đãi, miễn giảm TNDN | Công ty có thuộc diện miễn/giảm nào không? Đã có xác nhận căn cứ và điều kiện giữ ưu đãi chưa? | Đầu mỗi năm; trước quyết toán | [05 — Thuế](<../references/05-tax.md>) | Văn bản xác nhận của kế toán, cơ quan thuế; bảng điều kiện |
+| 28 | Thuế suất GTGT từng sản phẩm, dịch vụ | Mỗi loại dịch vụ đang xuất hoá đơn chịu thuế suất nào? Có bảng tra để người xuất hoá đơn dùng chung không? Mức 8% hết hạn 31/12/2026: đã kiểm văn bản mới và sửa phần mềm hoá đơn chưa? | Lập một lần; rà khi thêm dịch vụ hoặc luật đổi; **trước 01/01/2027** | Luật Thuế GTGT và nghị định hướng dẫn | Bảng thuế suất có căn cứ và ngày rà |
+| 29 | Ưu đãi, miễn giảm TNDN | Công ty có thuộc diện miễn/giảm nào không (miễn cho DNNVV đăng ký lần đầu, giảm 30% theo NQ 43 và NĐ 398/2026)? Đã có xác nhận căn cứ và điều kiện giữ ưu đãi chưa? | Đầu mỗi năm; trước quyết toán | [05 — Thuế](<../references/05-tax.md>) | Văn bản xác nhận của kế toán, cơ quan thuế; bảng điều kiện |
 | 30 | Hồ sơ chứng minh sản xuất phần mềm | Nếu xin ưu đãi phần mềm: có hồ sơ chứng minh quy trình sản xuất cho từng sản phẩm không? | Khi theo đuổi ưu đãi | Quy định về hoạt động sản xuất sản phẩm phần mềm | Tài liệu yêu cầu, thiết kế, kiểm thử, phát hành theo từng phiên bản |
 | 31 | Hạch toán riêng thu nhập ưu đãi | Có tách doanh thu, chi phí phần được ưu đãi và phần không được ưu đãi trên sổ không? | Thiết lập một lần | Luật Thuế TNDN, điều về hạch toán riêng | Hệ thống tài khoản hoặc mã chi tiết; bảng phân bổ |
 | 32 | Chi phí được trừ và khoản bị loại | Có danh sách khoản chi thiếu chứng từ, không phục vụ kinh doanh, hoặc thanh toán sai cách không? | Hằng quý; trước quyết toán | Luật Thuế TNDN, điều về chi phí được trừ | Bảng rà chi phí theo kỳ, có kết luận của kế toán |
@@ -96,7 +96,7 @@ Chi tiết: [09 — HKD và hoá đơn](<../references/09-hkd-tax-invoices.md>).
 | 45 | Sổ quản lý lao động | Có sổ hoặc dữ liệu quản lý lao động cập nhật ngày vào, ngày nghỉ, hợp đồng, lương không? | Cập nhật khi biến động | Nghị định hướng dẫn Bộ luật Lao động về quản lý lao động | Sổ quản lý lao động (giấy hoặc điện tử) |
 | 46 | Báo cáo tình hình sử dụng lao động 6 tháng | Đã nộp kỳ gần nhất chưa, qua kênh nào? Có bằng chứng không? | Trước 05/06 và trước 05/12 | Xem [10 — Báo cáo sử dụng lao động](<../references/10-labor-usage-report.md>) | Bản ký số đã nộp; bản cổng xuất; ảnh trạng thái ([checklist riêng](<checklist-bao-cao-su-dung-lao-dong.md>)) |
 | 47 | Nội quy lao động | Đã ban hành nội quy chưa? Có phải đăng ký với cơ quan lao động không (theo số lao động)? Người lao động đã ký nhận chưa? | Ban hành một lần; sửa khi cần | Bộ luật Lao động, phần kỷ luật và nội quy | Quyết định ban hành; nội quy **bản ký**; biên bản NLĐ đã nhận |
-| 48 | Thang lương, bảng lương | Đã xây dựng thang bảng lương làm căn cứ ký HĐ và đóng BHXH chưa? | Ban hành một lần; khi đổi chính sách | Bộ luật Lao động, phần tiền lương | Thang bảng lương **bản ký**; quyết định ban hành |
+| 48 | Thang lương, bảng lương | Đã xây dựng thang bảng lương làm căn cứ ký HĐ và đóng BHXH chưa? Có mức nào thấp hơn lương tối thiểu vùng từ 01/01/2027 không (vùng I: 5.700.000 đồng/tháng)? | Ban hành một lần; khi đổi chính sách | Bộ luật Lao động, phần tiền lương; [NĐ 399/2026](https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-399-2026-nd-cp-quy-dinh-muc-luong-toi-thieu-tu-01-01-2027-11926110315241276.htm) | Thang bảng lương **bản ký**; quyết định ban hành |
 | 49 | Đối thoại tại nơi làm việc | Năm nay đã tổ chức đối thoại định kỳ và lập biên bản chưa? | Ít nhất mỗi năm một lần | Bộ luật Lao động; nghị định về dân chủ ở cơ sở | Biên bản đối thoại có chữ ký các bên |
 | 50 | Nghỉ phép năm | Có theo dõi ngày phép từng người không? Người nghỉ việc đã được thanh toán phép chưa nghỉ chưa? | Hằng năm; khi có người nghỉ | Bộ luật Lao động, phần nghỉ hằng năm | Bảng chốt phép năm có xác nhận |
 | 51 | Chấm dứt hợp đồng | Người nghỉ có đơn hoặc thoả thuận, quyết định chấm dứt, biên bản bàn giao, quyết toán, báo giảm BHXH, chốt sổ chưa? | Mỗi lần có người nghỉ | Bộ luật Lao động, phần chấm dứt HĐ | Bộ hồ sơ nghỉ việc đủ chữ ký |
@@ -119,7 +119,7 @@ Chi tiết: [09 — HKD và hoá đơn](<../references/09-hkd-tax-invoices.md>).
 | 58 | Đối tượng tham gia bảo hiểm bắt buộc | Ai thuộc diện đóng BHXH, BHYT, BHTN? Có ai thuộc diện mà chưa tham gia không? | Mỗi lần có người mới | Luật BHXH 2024; Luật Việc làm | Tờ khai tham gia; danh sách đóng (C12) từng tháng |
 | 59 | Người quản lý doanh nghiệp | Chủ sở hữu/giám đốc có hưởng lương không? Có thuộc diện đóng BHXH không? | Khi thay đổi chế độ lương | Luật BHXH 2024 | Quyết định về lương của người quản lý; xác nhận danh sách đóng |
 | 60 | Báo tăng, báo giảm | Ngày báo tăng, báo giảm có khớp ngày vào làm, ngày nghỉ thực tế không? | Khi có biến động | Luật BHXH và hướng dẫn thủ tục | Hồ sơ báo tăng/giảm đã được duyệt |
-| 61 | Mức lương đóng | Mức lương đóng BHXH có khớp HĐLĐ, bảng lương và thang bảng lương không? Có thấp hơn mức tối thiểu không? | Hằng tháng; khi tăng lương | Luật BHXH 2024 | Chứng từ nộp tiền từng tháng; C12 đối chiếu |
+| 61 | Mức lương đóng | Mức lương đóng BHXH có khớp HĐLĐ, bảng lương và thang bảng lương không? Có thấp hơn mức tối thiểu không (rà lại khi lương tối thiểu vùng tăng từ 01/01/2027)? | Hằng tháng; khi tăng lương | Luật BHXH 2024 | Chứng từ nộp tiền từng tháng; C12 đối chiếu |
 | 62 | Khoản nào tính đóng, khoản nào không | Phụ cấp, thưởng, hỗ trợ (ăn trưa, nhà ở) có được xếp đúng nhóm tính đóng hoặc không tính đóng không? | Khi thiết kế, sửa cơ cấu lương | Luật BHXH 2024 và hướng dẫn về tiền lương làm căn cứ đóng | Quy chế lương ghi rõ từng khoản |
 | 63 | Kinh phí công đoàn | Đã nộp kinh phí công đoàn đúng tỷ lệ và đúng kỳ chưa? Có biết phần được giữ lại sử dụng không? | Hằng tháng hoặc theo kỳ đăng ký | Luật Công đoàn | Chứng từ nộp; quyết toán phần được sử dụng (nếu có) |
 
@@ -173,6 +173,15 @@ Chi tiết: [09 — HKD và hoá đơn](<../references/09-hkd-tax-invoices.md>).
 | Theo công văn địa phương (thường cuối năm) | Quỹ phòng, chống thiên tai; báo cáo tiền lương, thưởng Tết; các biểu khảo sát của phường/xã |
 | Mỗi năm một lần | Gia hạn chữ ký số và tên miền trước ngày hết hạn; khám sức khoẻ; buổi đối thoại với người lao động; rà giấy phép phần mềm |
 
+**Mốc riêng của năm 2027:**
+
+| Ngày | Việc |
+|---|---|
+| 01/01/2027 | Lương tối thiểu vùng mới ([NĐ 399/2026](https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-399-2026-nd-cp-quy-dinh-muc-luong-toi-thieu-tu-01-01-2027-11926110315241276.htm)): I 5.700.000; II 5.080.000; III 4.450.000; IV 4.040.000 đồng/tháng. Hết giảm GTGT 2% nếu không có văn bản gia hạn. Luật 33/2026 về TNDN, TNCN có hiệu lực ([05](<../references/05-tax.md>)) |
+| 31/01/2027 | Hộ, cá nhân kinh doanh doanh thu năm 2026 không quá 1 tỷ thông báo doanh thu ([09](<../references/09-hkd-tax-invoices.md>)) |
+| 01/03/2027 | Luật 52, 53, 57/2026 về lao động, BHXH, ATVSLĐ có hiệu lực; thêm 02 ngày nghỉ lễ hưởng lương **27/7 và 24/11**: sửa nội quy, lịch nghỉ, bảng chấm công. Luật 62/2026 về kế toán: rà hợp đồng dịch vụ kế toán ([04](<../references/04-accounting.md>)). Luật Đấu thầu 60/2026 có hiệu lực |
+| 01/07/2027 | Luật Phát triển DNNVV 28/2026 có hiệu lực ([02](<../references/02-sme-law-2026.md>)) |
+
 ## Kinh nghiệm thực tế theo từng mục
 
 Phần này là **chuyện đã làm thật**, không phải quy định. Mỗi đoạn ghi rõ nơi và thời điểm, vì thủ tục khác nhau theo địa phương và thay đổi theo năm. Đọc để biết chỗ hay vấp, rồi vẫn phải kiểm văn bản và công văn của nơi mình. Muốn góp kinh nghiệm, xem mục **Đóng góp kinh nghiệm** cuối file.
@@ -188,7 +197,7 @@ Ký hiệu nguồn: **[NDT]** là kinh nghiệm của người duy trì skill (d
 - Tờ khai ký bằng dịch vụ ký số từ xa có thể phải xác thực nhiều lần trên điện thoại. Hãy hẹn giờ với kế toán để không lỡ hạn.
 - Nộp tiền xong thì **nhờ kế toán tra sổ nghĩa vụ** trên cổng thuế để chắc khoản tiền đã được ghi nhận, không chỉ giữ giấy nộp tiền.
 - Khoản nộp thừa kỳ trước có thể được bù trừ sang kỳ sau. Hỏi rõ số sau bù trừ trước khi chuyển tiền.
-- Doanh nghiệp nhỏ đăng ký lần đầu có thể thuộc diện **miễn TNDN có thời hạn** (xem [00](<../references/00-legal-status.md>), NQ198/2025). Xin kế toán xác nhận căn cứ bằng văn bản và lưu lại, để biết vì sao không tạm nộp.
+- Doanh nghiệp nhỏ đăng ký lần đầu có thể thuộc diện **miễn TNDN có thời hạn** (xem [00](<../references/00-legal-status.md>), NQ198/2025; từ 01/01/2027 theo Luật 33/2026, miễn 03 năm từ khi được cấp giấy chứng nhận lần đầu). Xin kế toán xác nhận căn cứ bằng văn bản và lưu lại, để biết vì sao không tạm nộp.
 
 **#54 Khám sức khoẻ định kỳ** · [NDT] Hà Nội, 10–11/2026
 - Phường đề nghị doanh nghiệp cập nhật số người đã khám vào biểu theo dõi chung của Sở Y tế. Khi biểu chung quá tải, phường mở biểu riêng cho các doanh nghiệp trên địa bàn. Kiểm trước khi nhập để không nhập trùng.

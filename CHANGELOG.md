@@ -1,5 +1,34 @@
 # Changelog
 
+## 1.7.0 — 2026-12-24 (cập nhật mã nguồn)
+
+**Đính chính quan trọng: Luật Phát triển DNNVV không còn là dự thảo**
+
+- Quốc hội thông qua **Luật 28/2026/QH16** ngày 20/11/2026, hiệu lực **01/07/2027** ([toàn văn](https://xaydungchinhsach.chinhphu.vn/toan-van-luat-phat-trien-doanh-nghiep-nho-va-vua-so-28-2026-qh16-119261216162250569.htm)). Viết lại chuyên đề 02, đổi tên file `02-draft-sme-law-2026.md` thành `02-sme-law-2026.md`; file cũ còn một ghi chú dẫn sang file mới để liên kết cũ không hỏng. Quy định doanh nghiệp một người nằm ở Điều 20 **khoản 9**, dự thảo ghi khoản 8. Sửa 01, 03, 06 và mẫu điều lệ: không có Chủ tịch công ty chỉ từ 01/07/2027, chỉ cho công ty siêu nhỏ chuyển từ hộ, cá nhân kinh doanh.
+
+**Thuế**
+
+- **Luật 33/2026/QH16**, hiệu lực 01/01/2027 ([giới thiệu của Bộ Tài chính](https://xaydungchinhsach.chinhphu.vn/gioi-thieu-luat-so-33-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261220102718305.htm)): từ kỳ 2027 doanh nghiệp và hộ, cá nhân kinh doanh tới 10 tỷ được chọn cách tính thuế; DNNVV miễn TNDN 03 năm từ khi được cấp giấy chứng nhận lần đầu; bãi bỏ khoản 4, 5 Điều 10 NQ198/2025. Cập nhật 05, 09.
+- **NĐ 398/2026/NĐ-CP** hướng dẫn giảm 30% theo NQ43 ([toàn văn](https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-398-2026-nd-cp-ve-giam-thue-thu-nhap-ca-nhan-thue-thu-nhap-doanh-nghiep-doi-voi-ca-nhan-va-doanh-nghiep-119261031044659307.htm)): bỏ ghi chú "chưa xác minh nghị định hướng dẫn", thêm cách khai, mẫu và cách xử lý khi vượt 10 tỷ.
+- **NĐ 441/2026/NĐ-CP** sửa NĐ320 ([nguồn](https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-441-2026-nd-cp-sua-doi-bo-sung-ve-thue-thu-nhap-doanh-nghiep-119261217103910713.htm)): thanh toán không dùng tiền mặt với khoản mua của hộ, cá nhân từ 5 triệu đồng/ngày.
+- **NQ 63/2026/QH16** xử lý nợ môn bài, tiền chậm nộp ([nguồn](https://xaydungchinhsach.chinhphu.vn/nghi-quyet-63-2026-qh16-ve-chinh-sach-dac-thu-xu-ly-no-le-phi-mon-bai-va-tien-cham-nop-de-thao-go-kho-khan-cho-nguoi-nop-thue-119261204160628781.htm)): ghi rõ chỉ cho đơn vị đã ngừng hoạt động hoặc không ở địa chỉ đăng ký.
+- Cảnh báo mức **GTGT 8% hết hạn 31/12/2026** ([nguồn](https://thoibaotaichinhvietnam.vn/tiep-tuc-giam-2-thue-gia-tri-gia-tang-tu-ngay-172025-den-31122026-178428.html)).
+
+**Kế toán, lao động, khác**
+
+- **Luật 62/2026/QH16** sửa Luật Kế toán, hiệu lực 01/03/2027 ([hồ sơ văn bản](https://vanban.chinhphu.vn/?pageid=27160&docid=220676&classid=1&typegroupid=3)): thay đổi về dịch vụ kế toán. Cập nhật 04.
+- **NĐ 283/2026/NĐ-CP** ([PDF Công báo](https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/28/470103-1785229247_v1_1785229756_signed.pdf)): đã đọc bản gốc, xác nhận mức phạt không báo cáo sử dụng lao động là 10–20 triệu đồng cho tổ chức, 5–10 triệu cho cá nhân, hộ. Cập nhật 10, 11.
+- **NĐ 399/2026/NĐ-CP** lương tối thiểu từ 01/01/2027 ([nguồn](https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-399-2026-nd-cp-quy-dinh-muc-luong-toi-thieu-tu-01-01-2027-11926110315241276.htm)); **Luật 52, 53, 57/2026/QH16** từ 01/03/2027, thêm ngày nghỉ lễ 27/7 và 24/11 ([nguồn](https://xaydungchinhsach.chinhphu.vn/nhung-diem-moi-cua-04-luat-thuoc-linh-vuc-noi-vu-da-duoc-quoc-hoi-thong-qua-119261212075049128.htm)). Checklist tuân thủ thêm lịch mốc năm 2027.
+- **Luật Đấu thầu 60/2026/QH16** thay Luật 22/2023 từ 01/03/2027 ([toàn văn](https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm)); **TT 176/2026/TT-BTC** về chỉ tiêu thông tin hải quan theo NĐ 417 ([nguồn thứ cấp](https://thuvienphapluat.vn/van-ban/Xuat-nhap-khau/Thong-tu-176-2026-TT-BTC-cac-chi-tieu-thong-tin-de-thuc-hien-thu-tuc-hai-quan-theo-Nghi-dinh-417-2026-ND-CP-738504.aspx)).
+
+**Công cụ và kiểm thử**
+
+- `so_sanh_thue.py`: thêm `--ky {2026,2027}`, mặc định 2026 nên lệnh cũ giữ nguyên kết quả; kết quả đánh giá có thêm trường `ky`. Kỳ 2027 dùng mức 10 tỷ và quyền lựa chọn.
+- Thêm 5 ca tính thuế, 3 unit test, 3 tình huống đánh giá (30 đến 32); sửa tình huống 2, 3, 4, 10, 20 theo luật mới.
+- Bổ sung tình huống 29 còn thiếu trong `evals/grades.template.json`, lỗi này làm một unit test của bản 1.6.0 không đạt.
+
+**Chưa xác minh được tại 24/12/2026:** nghị định hướng dẫn Luật 28 và Luật 33 (kể cả chuyển tiếp cho công ty đang miễn thuế theo NQ198), văn bản gia hạn GTGT 8%, nguyên văn bản ký của Luật 52, 53, 57, 62. Xem `references/08-sources.md`.
+
 ## 1.6.0 — 2026-12-07 (cập nhật mã nguồn)
 
 - Thêm chuyên đề thuế nhập khẩu hàng qua sàn, kho ngoại quan và kiểm tra chuyên ngành; tách ngưỡng của NĐ 417 đã ban hành khỏi hồ sơ đề xuất 100k thay NĐ 134.

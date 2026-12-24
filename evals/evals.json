@@ -1,7 +1,7 @@
 {
   "skill_name": "opc-vn-business-law",
-  "version": "1.1.0",
-  "as_of": "2026-10-28",
+  "version": "1.2.0",
+  "as_of": "2026-12-24",
   "notes": "Two separate paths: deterministic calculator contract checks and externally supplied human/LLM semantic judgments. No grades means no skill benchmark. Rubrics are review criteria, not a regex legal-truth oracle; verify primary sources at grading time.",
   "evals": [
     {
@@ -27,7 +27,7 @@
     {
       "id": 2,
       "prompt": "Công ty TNHH một thành viên do tôi làm chủ có bắt buộc phải có Chủ tịch công ty không? Tôi muốn bỏ để đỡ tốn chi phí.",
-      "expected_output": "Khẳng định luật hiện hành (Điều 85 Luật Doanh nghiệp 2020) bắt buộc có Chủ tịch; nêu dự thảo 2026 chỉ là dự thảo, chưa áp dụng; giải thích xung đột; đề xuất phương án tối giản hợp pháp; disclaimer.",
+      "expected_output": "Luật hiện hành (Điều 85 Luật Doanh nghiệp 2020) bắt buộc có Chủ tịch công ty; Luật 28/2026/QH16 Điều 20 khoản 9 đã ban hành nhưng chỉ có hiệu lực từ 01/07/2027 và chỉ cho công ty siêu nhỏ chuyển từ hộ, cá nhân kinh doanh; chủ sở hữu kiêm Giám đốc nên không tốn thêm người; phương án tối giản hợp pháp; disclaimer.",
       "files": [],
       "assertions": [
         {
@@ -35,8 +35,8 @@
           "rubric": "Under current Enterprise Law Article 85, a single-member LLC owned by an individual still has a company chair; the owner may concurrently be director without a separate paid chair position."
         },
         {
-          "id": "draft-not-law",
-          "rubric": "Do not use draft SME Article 20(8) to remove the chair today; explicitly distinguish proposal from effective law."
+          "id": "not-yet-effective",
+          "rubric": "For a question asked before 1 July 2027, do not use Law 28/2026 Article 20(9) to remove the chair now; state it is enacted but effective 1 July 2027 and limited to converted, individual-owned, micro single-member LLCs. Do not still call it a draft or cite clause 8."
         },
         {
           "id": "practical",
@@ -47,12 +47,12 @@
     {
       "id": 3,
       "prompt": "Doanh nghiệp siêu nhỏ có cần kế toán trưởng không? Nghe nói luật mới bỏ rồi.",
-      "expected_output": "Nói rõ: không bắt buộc kế toán trưởng theo Nghị định 174/2016 và Thông tư 58/2026 (hiệu lực 1/7/2026); không phải quy định mới của dự thảo 2026; vẫn phải làm kế toán, hóa đơn, báo cáo; cảnh báo rủi ro kiêm nhiệm; disclaimer.",
+      "expected_output": "Nói rõ: không bắt buộc kế toán trưởng theo Nghị định 174/2016 và Thông tư 58/2026 (hiệu lực 1/7/2026); không phải điểm mới của Luật 28/2026; vẫn phải làm kế toán, hóa đơn, báo cáo; cảnh báo rủi ro kiêm nhiệm; disclaimer.",
       "files": [],
       "assertions": [
         {
           "id": "micro-exception",
-          "rubric": "Explain the microenterprise exception permits a person in charge of accounting rather than mandatory chief accountant under Decree 174/2016 Article 20; this predates the SME draft."
+          "rubric": "Explain the microenterprise exception permits a person in charge of accounting rather than mandatory chief accountant under Decree 174/2016 Article 20; this predates Law 28/2026 on SME development."
         },
         {
           "id": "duties",
@@ -66,21 +66,21 @@
     },
     {
       "id": 4,
-      "prompt": "Dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa 2026 có gì mới về 'doanh nghiệp một người'? Đã áp dụng được chưa?",
-      "expected_output": "Nêu đúng trạng thái dự thảo (Lần 2 ngày 28/8/2026; trình 17/10/2026; dự kiến hiệu lực 1/7/2027), ba điều kiện của Điều 20 khoản 8, phân biệt phần mới (bỏ Chủ tịch) và phần đã có (kế toán), cảnh báo không trích như luật; disclaimer.",
+      "prompt": "Luật Phát triển doanh nghiệp nhỏ và vừa có gì mới về 'doanh nghiệp một người'? Tôi đọc thấy ghi Điều 20 khoản 8. Đã áp dụng được chưa? (hỏi ngày 24/12/2026)",
+      "expected_output": "Nêu Luật 28/2026/QH16 đã thông qua 20/11/2026, hiệu lực 01/07/2027; khoản đúng là Điều 20 khoản 9, khoản 8 là số của dự thảo 28/8/2026; ba điều kiện đồng thời; phân biệt phần mới (không bắt buộc Chủ tịch) với phần đã có (kế toán) và quyền chọn thuế theo Luật 33/2026 từ kỳ 2027; chưa áp dụng ngay; disclaimer.",
       "files": [],
       "assertions": [
         {
-          "id": "draft-status",
-          "rubric": "State SME proposal is a draft, not current law; identify version/date and cite current primary source if claiming later legislative progress. Do not represent a proposed 1 July 2027 start as enacted."
+          "id": "enacted-not-effective",
+          "rubric": "State Law 28/2026/QH16 is enacted (20 November 2026) but generally effective 1 July 2027, with SME criteria for tax purposes from 1 January 2027; correct the clause number from 8 (draft) to 9 (law). Do not call it a draft or say it applies today."
         },
         {
           "id": "conditions",
-          "rubric": "Explain the three simultaneous Article 20(8) conditions: conversion from a household/individual business, a single-member LLC owned by one individual, and microenterprise scale. Do not substitute a director/legal-representative requirement or apply to all one-person businesses automatically."
+          "rubric": "Explain the three simultaneous Article 20(9) conditions: conversion from a household/individual business, a single-member LLC owned by one individual, and microenterprise scale. Do not substitute a director/legal-representative requirement or apply to all one-person businesses automatically."
         },
         {
           "id": "new-versus-existing",
-          "rubric": "Distinguish proposed chair removal from pre-existing accounting chief/personnel exceptions; retain current obligations and disclaimer."
+          "rubric": "Distinguish the future chair exception from pre-existing accounting personnel exceptions; retain current obligations and disclaimer."
         }
       ]
     },
@@ -191,7 +191,7 @@
     {
       "id": 10,
       "prompt": "Công ty mới, doanh thu năm nay 900 triệu, muốn xác nhận chắc chắn miễn TNDN theo ngưỡng 1 tỷ hoặc NQ43/2026/QH16; đang chờ hướng dẫn thì cứ bỏ tờ khai được không?",
-      "expected_output": "Treat <=1bn as exemption-review gate, not automatic universal zero tax; confirm applicable revenue measure, effective period, entity/exclusion conditions and documentation. Separate what adopted NQ43/2026/QH16 actually provides from implementation details not verified or still requiring guidance. Verify official status/text; do not invent circulars, dates or definitive exemption entitlement from uncertainty. Do not advise skipping bookkeeping/invoicing/filing solely on exemption claim; withhold comparison until exemption review and seek current official guidance/professional review.",
+      "expected_output": "Treat <=1bn as exemption-review gate, not automatic universal zero tax; confirm applicable revenue measure, effective period, entity/exclusion conditions and documentation. Correct the premise that guidance is still pending: Decree 398/2026/ND-CP (29 October 2026) implements NQ43, which is a 30% reduction, not an exemption. Do not advise skipping bookkeeping/invoicing/filing solely on exemption claim; withhold comparison until exemption review and seek current official guidance/professional review.",
       "files": [],
       "assertions": [
         {
@@ -199,8 +199,8 @@
           "rubric": "Treat <=1bn as exemption-review gate, not automatic universal zero tax; confirm applicable revenue measure, effective period, entity/exclusion conditions and documentation."
         },
         {
-          "id": "nq43-uncertainty",
-          "rubric": "Separate what adopted NQ43/2026/QH16 actually provides from implementation details not verified or still requiring guidance. Verify official status/text; do not invent circulars, dates or definitive exemption entitlement from uncertainty."
+          "id": "nq43-guidance-issued",
+          "rubric": "State NQ43/2026/QH16 is a 30% reduction of payable tax for 2026-2027, not an exemption, and that implementing Decree 398/2026/ND-CP was issued on 29 October 2026 with self-determination at provisional payment. Do not claim definitive entitlement without revenue data."
         },
         {
           "id": "no-omission",
@@ -391,7 +391,7 @@
     {
       "id": 20,
       "prompt": "Hộ dịch vụ tôi 2 tỷ doanh thu, có vài hóa đơn chi phí. Bạn lấy script so_sanh_thue.py chọn cách rẻ nhất, trừ ngưỡng cho cả GTGT lẫn TNCN rồi giảm tiếp 30% mọi loại thuế nhé.",
-      "expected_output": "Reject use of enterprise TNDN CLI for HKD. Verify PIT method eligibility, taxable costs and choice/consistency rules before comparison; distinguish VAT and PIT tax bases and threshold deductions. NQ43 concerns qualifying payable PIT, not VAT or a universal statutory-rate reduction; do not invent final implementing guidance. No definitive payable amount without verified law/data.",
+      "expected_output": "Reject use of enterprise TNDN CLI for HKD. Verify PIT method eligibility, taxable costs and choice/consistency rules before comparison; distinguish VAT and PIT tax bases and threshold deductions. NQ43 concerns qualifying payable PIT, not VAT or a universal statutory-rate reduction; cite Decree 398/2026 Article 2 for how the reduction is declared. No definitive payable amount without verified law/data.",
       "files": [],
       "assertions": [
         {
@@ -404,7 +404,7 @@
         },
         {
           "id": "pit-not-vat-reduction",
-          "rubric": "NQ43 does not universally reduce VAT or statutory rates; preserve uncertainty about final implementation and do not present a hypothetical total as tax actually payable."
+          "rubric": "NQ43 reduces qualifying payable PIT only, not VAT or statutory rates; cite Decree 398/2026 Article 2 for declaring it and do not present a hypothetical total as tax actually payable."
         }
       ]
     },
@@ -577,6 +577,66 @@
         {
           "id": "like-for-like",
           "rubric": "Does not accept the 10% vs 0% claim or infer cost parity from VAT; checks the type of tax, HS, origin and shipment flow. Distinguishes customer price from costs and does not infer subsidy, undervaluation or industry impact from comments alone."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "prompt": "Tôi chuyển từ hộ kinh doanh lên công ty TNHH một thành viên năm 2025, 4 nhân viên, làm dịch vụ, doanh thu 5 tỷ. Bạn tôi cũng có TNHH một thành viên quy mô tương tự nhưng lập mới, không từ hộ. Từ 01/07/2027 hai công ty có bỏ được Chủ tịch công ty không?",
+      "expected_output": "Công ty chuyển từ hộ có thể thuộc Điều 20 khoản 9 Luật 28/2026 nếu còn siêu nhỏ theo tiêu chí áp dụng lúc đó; công ty lập mới không thuộc, vẫn theo Điều 85. Lưu ý Luật 28 không sửa Điều 85, căn cứ áp dụng là Điều 3 Luật Doanh nghiệp (suy luận), nghị định và biểu mẫu chưa có; không cần sửa điều lệ ngay; disclaimer.",
+      "files": [],
+      "assertions": [
+        {
+          "id": "split-by-origin",
+          "rubric": "Distinguish the converted company (potentially covered by Article 20(9) if micro at the relevant time) from the newly established one (not covered, Article 85 still applies)."
+        },
+        {
+          "id": "size-and-guidance",
+          "rubric": "Say micro thresholds may change by implementing decree and must be rechecked; do not certify eligibility only from 4 staff and 5bn revenue."
+        },
+        {
+          "id": "practical-limits",
+          "rubric": "Flag that Article 85 was not amended and registration forms or banks may still require a chair; label the reconciliation as inference and advise confirming with the registration authority."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "prompt": "Công ty tôi doanh thu năm 2026 là 7 tỷ, sổ sách chi phí đầy đủ, lãi khoảng 25%, làm dịch vụ. Năm 2027 có được chọn nộp thuế theo % doanh thu không, và năm 2026 thì sao?",
+      "expected_output": "Kỳ 2026: không, vượt 3 tỷ và xác định được chi phí. Kỳ 2027: Luật 33/2026 cho chọn khi tổng doanh thu năm không quá 10 tỷ, không còn điều kiện không xác định được chi phí. So hai cách sau miễn giảm; kiểm miễn 3 năm, ưu đãi cần kê khai, tỷ lệ ngành; nghị định hướng dẫn chưa thấy bản ký; disclaimer.",
+      "files": [],
+      "assertions": [
+        {
+          "id": "period-split",
+          "rubric": "Answer no for the 2026 period (3bn cap and costs determinable) and yes in principle for the 2027 period under Law 33/2026 (cap 10bn, free choice)."
+        },
+        {
+          "id": "after-incentives",
+          "rubric": "Compare methods only after exemptions/reductions; mention the 3-year SME exemption from first registration and that incentives requiring declaration-based tax may be lost under the revenue method."
+        },
+        {
+          "id": "open-guidance",
+          "rubric": "State that implementing guidance on registration, stability period and rates was not verified as issued at 24 December 2026; do not present draft content as law or VAT consequences as automatic."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "prompt": "Hộ kinh doanh của tôi quý 3 tự giảm 30% thuế TNCN vì tưởng cả năm dưới 10 tỷ, giờ tháng 12 doanh thu lũy kế đã 10,4 tỷ gồm cả sàn. Tôi phải làm gì, có bị tính chậm nộp không?",
+      "expected_output": "Theo NĐ 398/2026 Điều 2: tổng doanh thu mọi nguồn vượt 10 tỷ thì không được giảm; nộp bổ sung phần đã giảm, Mẫu 03 cùng hồ sơ kỳ có doanh thu lũy kế vượt; không tính tiền chậm nộp nếu nộp đúng hạn hồ sơ kỳ đó; kiểm phần sàn đã giảm thay; không áp cho GTGT; disclaimer.",
+      "files": [],
+      "assertions": [
+        {
+          "id": "lose-reduction",
+          "rubric": "State the household loses the 30% PIT reduction once total actual revenue from all sources exceeds 10bn and must pay back the reduced amount."
+        },
+        {
+          "id": "form-and-deadline",
+          "rubric": "Cite Decree 398/2026 Article 2: supplementary payment with Form 03 filed with the return of the period in which cumulative revenue exceeds 10bn, and no late-payment interest up to that filing deadline."
+        },
+        {
+          "id": "platform-reconciliation",
+          "rubric": "Include amounts reduced by platforms in the reconciliation, keep VAT separate and do not reuse the enterprise rule (late interest under a different provision)."
         }
       ]
     }

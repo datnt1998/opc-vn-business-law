@@ -21,7 +21,7 @@ Tác giả không bảo đảm và không chịu trách nhiệm về:
 - việc văn bản pháp luật được trích dẫn còn hiệu lực tại thời điểm người dùng sử dụng;
 - kết quả tính toán từ script, do script chỉ minh họa nguyên tắc và phụ thuộc vào dữ liệu/giả định người dùng nhập.
 
-Văn bản pháp luật Việt Nam thay đổi thường xuyên. Mốc dữ liệu của skill là **17/10/2026**; sau thời điểm này, người dùng phải tự kiểm tra lại.
+Văn bản pháp luật Việt Nam thay đổi thường xuyên. Mốc cập nhật gần nhất của skill là **24/12/2026**, chỉ cho các văn bản liệt kê ở đầu `references/00-legal-status.md`; các phần khác giữ mốc cũ hơn ghi trong từng file; sau thời điểm này, người dùng phải tự kiểm tra lại.
 
 ## 3. Giới hạn trách nhiệm
 
@@ -76,7 +76,7 @@ Bằng việc sử dụng skill này, người dùng xác nhận đã đọc, hi
 
 This project provides **general reference information** about Vietnamese business law, tax and accounting for one-person companies. It is **not legal, tax, or accounting advice**, does not create a lawyer–client relationship, and comes with **no warranty** of accuracy, completeness, or fitness for a particular purpose.
 
-Laws change frequently; the data is current as of **17 October 2026**. Always verify against official sources and consult a licensed Vietnamese lawyer or accountant before making decisions.
+Laws change frequently; the latest partial update is **24 December 2026** and covers only the texts listed at the top of `references/00-legal-status.md`; other parts keep the older dates stated in each file. Always verify against official sources and consult a licensed Vietnamese lawyer or accountant before making decisions.
 
 To the maximum extent permitted by law, the authors and Diginno **disclaim all liability** for any direct, indirect, incidental, special, consequential, or punitive damages, loss of profits, data, or business interruption arising from the use of or inability to use this material.
 

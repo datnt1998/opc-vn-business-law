@@ -2,6 +2,14 @@
 
 Tài liệu dành cho người duy trì skill. Trước khi phát hành, chạy qua checklist bên dưới.
 
+## Kiểm chứng 1.7.0 — chạy local 24/12/2026, chưa phát hành
+
+- **Phạm vi:** văn bản mới từ cuối tháng 10 đến 24/12/2026 ảnh hưởng doanh nghiệp nhỏ. Nguồn, phần đã đọc và giới hạn: `references/08-sources.md`, mục "Cập nhật luật mới — đợt 24/12/2026".
+- **Đọc nguyên văn trên nguồn chính thức:** Luật 28/2026 (các điều liên quan), NĐ 398/2026, NĐ 283/2026 (các điều về báo cáo), phần DNNVV của Luật 60/2026. **Chỉ đọc bản tóm tắt:** NĐ 441, NQ 63, NĐ 399, Luật 52, 53, 57, 62/2026, TT 176/2026. Luật 33/2026 đọc bài giới thiệu của Bộ Tài chính và bản PDF bên thứ ba đăng lại.
+- `python3 -B -m unittest discover -s tests -q`: **45 test pass** (bản 1.6.0 có 1 test không đạt vì thiếu tình huống 29 trong mẫu chấm). `python3 -B scripts/run_evals.py`: **63/63 ca CLI pass**. Bộ semantic có **32 tình huống / 95 assertion**. `--self-test`, `git diff --check`, đóng gói (ZIP 42 file, `.skill` 30 file) và `audit_public.sh`: pass.
+- **Phải kiểm lại sớm:** gia hạn GTGT 8% (trước 01/01/2027); nghị định hướng dẫn Luật 33 (trước hạn thông báo 31/01/2027); nghị định hướng dẫn Luật 52, 53, 57 và 62 (trước 01/03/2027); nghị định hướng dẫn Luật 28 (trước 01/07/2027).
+- Bộ semantic chưa chạy/chấm mô hình cho bản này.
+
 ## Kiểm chứng sau 1.5.0 — 05/12/2026 (trên main, chưa phát hành)
 
 - **Luật Doanh nghiệp:** đọc Văn bản hợp nhất 67/VBHN-VPQH (Luật 59/2020 + 03/2022 + 76/2025) từ PDF Công báo; xác minh toàn bộ dữ kiện [LDN] trong checklist thủ tục đăng ký (Điều 26, 30, 31, 46, 47, 75, 111, 113, 120, 177, 188, 208), không có dòng nào sai; bổ sung hạn đăng ký giảm vốn 30 ngày khi góp thiếu, hạn thanh toán cổ phần 90 ngày, nơi gửi quyết định giải thể, thứ tự trả nợ.
@@ -114,7 +122,7 @@ Nội dung zip giữ nguyên cấu trúc thư mục, có `SKILL.md` ở gốc.
 
 ## 6. Truyền thông đề xuất
 
-- Bài giới thiệu: "Vì sao 'không cần kế toán trưởng' không phải là tin mới" — dùng đúng insight trong `references/02-draft-sme-law-2026.md`.
+- Bài giới thiệu: "Vì sao 'không cần kế toán trưởng' không phải là tin mới" — dùng đúng insight trong `references/02-sme-law-2026.md`.
 - Demo 3 prompt mẫu (chọn mô hình, kiểm tra Chủ tịch, so sánh thuế).
 - Kèm disclaimer ngay trong bài, không chỉ trong repo.
 

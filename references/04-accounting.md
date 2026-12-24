@@ -6,7 +6,7 @@
 - **Không bắt buộc kế toán trưởng không có nghĩa là không cần kế toán.** Vẫn phải mở sổ, ghi chép, xuất hóa đơn, kê khai thuế, lập báo cáo tài chính (theo chế độ áp dụng) và lưu trữ chứng từ.
 - Doanh nghiệp **không phải siêu nhỏ** vẫn phải bố trí hoặc thuê kế toán trưởng (trừ khi pháp luật chuyên ngành có quy định khác).
 
-> **Rà soát một phần thuế/kế toán: 28/10/2026.** Đã dùng bằng chứng đọc điều khoản chính thức, chưa chứng nhận toàn bộ tình trạng sửa đổi. [Nguồn và giới hạn](<08-sources.md>).
+> **Rà soát một phần thuế/kế toán: 28/10/2026; bổ sung Luật 62/2026 và Luật 28/2026 ngày 24/12/2026.** Đã dùng bằng chứng đọc điều khoản chính thức, chưa chứng nhận toàn bộ tình trạng sửa đổi. [Nguồn và giới hạn](<08-sources.md>).
 
 ## Chọn chế độ: TT58 / TT133 / TT99, không dùng một mặc định cho mọi DN
 
@@ -32,7 +32,20 @@
 | [TT58/2026/TT-BTC](https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2026-tt-btc-469663.htm) | Điều 2–4; Điều 11 chuyển số dư; Điều 12 kỳ áp dụng | Đã kiểm hình điều khoản; năm tài chính bắt đầu từ/sau 01/07/2026; chưa khóa toàn bộ sửa đổi |
 | [TT133/2016/TT-BTC](https://congbao.chinhphu.vn/van-ban/thong-tu-so-133-2016-tt-btc-21048/15524.htm) | Bản gốc Điều 2–3: DNNVV có điều kiện | TT46 Điều 3 thay Điều 10 đã kiểm hình; các sửa đổi tiếp theo chưa khóa toàn bộ |
 | [TT99/2025/TT-BTC](https://congbao.chinhphu.vn/van-ban/thong-tu-so-99-2025-tt-btc-46529.htm) | Điều 2; Điều 31: chế độ DN chung và lựa chọn DNNVV | Không thay TT133; không bắt buộc mọi DNNVV |
-| Dự án sửa đổi Luật Kế toán | Có thể thay đổi quy định liên quan | DRAFT |
+| [Luật 62/2026/QH16](https://vanban.chinhphu.vn/?pageid=27160&docid=220676&classid=1&typegroupid=3) sửa Luật Kế toán, Luật Kiểm toán độc lập | Dịch vụ kế toán bỏ đăng ký hành nghề, chuyển sang hậu kiểm; Điều 50, 52, 56 (xem mục dưới) | **CHƯA HIỆU LỰC, từ 01/03/2027** |
+| [Luật 28/2026/QH16](<02-sme-law-2026.md>) | Điều 20 khoản 4, 7, 9 điểm b: chế độ siêu nhỏ 36 tháng, hỗ trợ phí dịch vụ kế toán, không bắt buộc kế toán trưởng | **CHƯA HIỆU LỰC, từ 01/07/2027** |
+
+### Từ 01/03/2027: Luật 62/2026/QH16
+
+Đọc qua bản tóm tắt và báo Tài chính, chưa đọc được chữ trên bản ký (bản quét). Kiểm bản gốc và nghị định hướng dẫn trước khi áp dụng.
+
+- Đơn vị kinh doanh **dịch vụ kế toán không còn phải đăng ký hành nghề** theo cơ chế cũ, chuyển sang kiểm tra sau. Khi thuê dịch vụ, không chỉ hỏi "có giấy đăng ký hành nghề không" mà phải kiểm năng lực người làm.
+- Người ký báo cáo tài chính cho khách phải có giấy chứng nhận năng lực. Người làm dịch vụ kế toán trưởng phải có chứng chỉ bồi dưỡng kế toán trưởng và ít nhất 2 năm kinh nghiệm. Chứng chỉ hành nghề cũ được coi tương đương.
+- **Doanh nghiệp vẫn chịu trách nhiệm** về số liệu khi thuê dịch vụ (Điều 50 khoản 1).
+- Hộ kinh doanh, cá nhân kinh doanh cũng được thuê dịch vụ kế toán, kế toán trưởng (Điều 56).
+- Hợp đồng dịch vụ kế toán ký từ 01/07/2026 đến trước ngày luật có hiệu lực được chạy tiếp tối đa 12 tháng: rà lại hợp đồng dài hạn.
+
+**TT133/2016** tại 24/12/2026 chưa bị thay. Bộ Tài chính dự kiến ban hành thông tư thay thế trong năm 2027 (QĐ 3177/QĐ-BTC ngày 30/10/2026, dẫn qua báo chí); đây là kế hoạch, không phải quy định.
 
 ## Ai phải làm kế toán?
 
@@ -59,7 +72,7 @@ Doanh nghiệp siêu nhỏ theo pháp luật về hỗ trợ DNNVV được bố
 - Nếu trong năm doanh nghiệp vượt ngưỡng siêu nhỏ: tiếp tục áp dụng đến hết năm tài chính hiện tại, từ năm sau áp dụng chế độ phù hợp.
 - Doanh nghiệp siêu nhỏ có thể chọn áp dụng chế độ kế toán doanh nghiệp nhỏ và vừa nếu phù hợp, nhưng phải nhất quán trong năm tài chính.
 
-> **Lưu ý lịch sử:** trước Thông tư 58/2026, [TT132/2018/TT-BTC Điều 8 khoản 1](https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/12/28371/25710-2-2019191-192132-2018-tt-btcpdf) (trang PDF 3, trang in 4) cũng đã cho doanh nghiệp siêu nhỏ bố trí phụ trách kế toán thay kế toán trưởng. Việc "bỏ kế toán trưởng" vì thế không phải quy định mới của dự thảo luật 2026.
+> **Lưu ý lịch sử:** trước Thông tư 58/2026, [TT132/2018/TT-BTC Điều 8 khoản 1](https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/12/28371/25710-2-2019191-192132-2018-tt-btcpdf) (trang PDF 3, trang in 4) cũng đã cho doanh nghiệp siêu nhỏ bố trí phụ trách kế toán thay kế toán trưởng. Việc "bỏ kế toán trưởng" vì thế không phải điểm mới của Luật 28/2026.
 
 ## Người không được làm kế toán — ngoại lệ cho công ty một người
 
@@ -72,7 +85,7 @@ Luật Kế toán 2015, Điều 52 quy định các nhóm không được làm k
 
 **Ngoại lệ quan trọng:** các hạn chế về người thân và người quản lý/thủ kho/thủ quỹ **không áp dụng** cho doanh nghiệp tư nhân và công ty TNHH do một cá nhân làm chủ sở hữu (Điều 52 khoản 3 và 4), và các trường hợp khác do Chính phủ quy định.
 
-Nghĩa là: với công ty một người, việc vợ/chồng/con hoặc người quản lý kiêm kế toán **đã được pháp luật cho phép từ trước**, không cần chờ dự thảo luật 2026.
+Nghĩa là: với công ty một người, việc vợ/chồng/con hoặc người quản lý kiêm kế toán **đã được pháp luật cho phép từ trước**, không cần chờ Luật 28/2026 có hiệu lực.
 
 ## Vẫn phải làm gì dù không có kế toán trưởng?
 

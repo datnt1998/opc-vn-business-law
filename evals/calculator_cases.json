@@ -639,7 +639,10 @@
       ],
       "exit_code": 0,
       "kind": "simulation",
-      "expected": {"thue_theo_loi_nhuan": 1530000000, "thue_theo_doanh_thu": 120000000}
+      "expected": {
+        "thue_theo_loi_nhuan": 1530000000,
+        "thue_theo_doanh_thu": 120000000
+      }
     },
     {
       "id": "invalid-income-NaN",
@@ -1128,6 +1131,137 @@
       "kind": "error",
       "exit_code": 2,
       "expected": {}
+    },
+    {
+      "id": "ky2027-choice-8bn-cost-known",
+      "args": [
+        "--ky",
+        "2027",
+        "--doanh-thu",
+        "8e9",
+        "--nganh",
+        "dich-vu",
+        "--ngoai-le",
+        "khong",
+        "--doanh-thu-can-cu",
+        "8e9",
+        "--xac-dinh-chi-phi",
+        "co",
+        "--loi-nhuan",
+        "1.2e9"
+      ],
+      "exit_code": 0,
+      "kind": "assessment",
+      "expected": {
+        "ky": 2027,
+        "trang_thai": "du_dieu_kien_so_bo",
+        "thue_suat": 0.17,
+        "ty_le_doanh_thu": 0.015,
+        "so_sanh.thue_theo_doanh_thu": 120000000.0,
+        "so_sanh.thue_theo_loi_nhuan": 204000000.0
+      },
+      "nonempty": [
+        "canh_bao"
+      ]
+    },
+    {
+      "id": "ky2027-exact-10bn",
+      "args": [
+        "--ky",
+        "2027",
+        "--doanh-thu",
+        "8e9",
+        "--nganh",
+        "dich-vu",
+        "--ngoai-le",
+        "khong",
+        "--doanh-thu-can-cu",
+        "10e9"
+      ],
+      "exit_code": 0,
+      "kind": "assessment",
+      "expected": {
+        "trang_thai": "du_dieu_kien_so_bo",
+        "so_sanh": null
+      },
+      "nonempty": [
+        "canh_bao"
+      ]
+    },
+    {
+      "id": "ky2027-above-10bn",
+      "args": [
+        "--ky",
+        "2027",
+        "--doanh-thu",
+        "8e9",
+        "--nganh",
+        "dich-vu",
+        "--ngoai-le",
+        "khong",
+        "--doanh-thu-can-cu",
+        "10000000001"
+      ],
+      "exit_code": 0,
+      "kind": "assessment",
+      "expected": {
+        "trang_thai": "khong_du_dieu_kien",
+        "so_sanh": null
+      },
+      "nonempty": [
+        "canh_bao"
+      ]
+    },
+    {
+      "id": "ky2027-exemption-gate",
+      "args": [
+        "--ky",
+        "2027",
+        "--doanh-thu",
+        "8e9",
+        "--nganh",
+        "dich-vu",
+        "--ngoai-le",
+        "khong",
+        "--doanh-thu-can-cu",
+        "1e9"
+      ],
+      "exit_code": 0,
+      "kind": "assessment",
+      "expected": {
+        "trang_thai": "can_kiem_tra_mien_thue",
+        "so_sanh": null
+      },
+      "nonempty": [
+        "canh_bao"
+      ]
+    },
+    {
+      "id": "ky2026-8bn-cost-known",
+      "args": [
+        "--ky",
+        "2026",
+        "--doanh-thu",
+        "8e9",
+        "--nganh",
+        "dich-vu",
+        "--ngoai-le",
+        "khong",
+        "--doanh-thu-can-cu",
+        "8e9",
+        "--xac-dinh-chi-phi",
+        "co"
+      ],
+      "exit_code": 0,
+      "kind": "assessment",
+      "expected": {
+        "ky": 2026,
+        "trang_thai": "khong_du_dieu_kien",
+        "so_sanh": null
+      },
+      "nonempty": [
+        "canh_bao"
+      ]
     }
   ]
 }

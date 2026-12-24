@@ -1,6 +1,6 @@
 # 11 — Bộ báo cáo lao động cuối năm (7 loại thường được liệt kê)
 
-> **as_of 05/12/2026 — rà soát một phần, cho kỳ cuối năm 2026.** Mọi căn cứ và mức phạt trong file này được **dẫn qua bài tổng hợp của bên thứ ba và trang hướng dẫn thủ tục**, chưa đọc lại bản gốc nghị định, thông tư trong đợt này (nhãn VALIDITY_UNCONFIRMED, xem [00](<00-legal-status.md>) và [08](<08-sources.md>)). Trước khi nộp, đọc công văn hướng dẫn mới nhất của Sở Nội vụ và Sở Y tế nơi đặt trụ sở.
+> **as_of 05/12/2026 — rà soát một phần, cho kỳ cuối năm 2026.** Mọi căn cứ và mức phạt trong file này được **dẫn qua bài tổng hợp của bên thứ ba và trang hướng dẫn thủ tục**, chưa đọc lại bản gốc nghị định, thông tư (nhãn VALIDITY_UNCONFIRMED; riêng mức phạt các dòng 1, 3, 4, 6 đã đối chiếu NĐ 283/2026 ngày 24/12, xem [00](<00-legal-status.md>) và [08](<08-sources.md>)). Trước khi nộp, đọc công văn hướng dẫn mới nhất của Sở Nội vụ và Sở Y tế nơi đặt trụ sở.
 
 Cuối năm, nhiều trang và nhóm cộng đồng chia sẻ danh sách "7 báo cáo phải nộp". Danh sách này giúp không bỏ sót, nhưng **không phải doanh nghiệp nào cũng phải nộp đủ 7**. File này giúp tự xác định báo cáo nào thuộc diện của mình, rồi lưu hồ sơ sao cho kiểm tra lại được.
 
@@ -16,7 +16,13 @@ Cuối năm, nhiều trang và nhóm cộng đồng chia sẻ danh sách "7 báo
 | 6 | Hoạt động cho thuê lại lao động | **Chỉ** doanh nghiệp có giấy phép cho thuê lại lao động | trước 20/12/2026 | NĐ 145/2020 | 1–3 triệu |
 | 7 | Tình hình tham gia bảo hiểm thất nghiệp (BHTN) năm | Người sử dụng lao động thuộc diện đóng BHTN | trước 15/01/2027 | Luật Việc làm và nghị định hướng dẫn | Chưa thấy chế tài riêng |
 
-Mức phạt dẫn theo bài tổng hợp, với căn cứ là NĐ 283/2026/NĐ-CP. Thông thường tổ chức bị phạt gấp đôi cá nhân. **Chưa đọc NĐ 283/2026 gốc**, nên không trích mức phạt cho khách khi chưa kiểm văn bản.
+Mức phạt dẫn theo bài tổng hợp, với căn cứ là NĐ 283/2026/NĐ-CP. Thông thường tổ chức bị phạt gấp đôi cá nhân.
+
+**Đã đối chiếu [NĐ 283/2026, bản Công báo](https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/28/470103-1785229247_v1_1785229756_signed.pdf) ngày 24/12/2026** (hiệu lực 10/09/2026, thay NĐ 12/2022): dòng 1 khớp Điều 11 khoản 2 điểm c; dòng 3 khớp Điều 31 khoản 2; dòng 4 khớp Điều 31 khoản 3; dòng 6 khớp Điều 19 khoản 3 (mức này đã là mức của tổ chức, không nhân đôi). Mức ở dòng 2 và 7 **chưa tìm thấy** trong phần đã đọc: không trích cho khách.
+
+### Thay đổi từ 01/03/2027
+
+[Luật 52/2026, 53/2026 và 57/2026](https://xaydungchinhsach.chinhphu.vn/nhung-diem-moi-cua-04-luat-thuoc-linh-vuc-noi-vu-da-duoc-quoc-hoi-thong-qua-119261212075049128.htm) sửa quy định lao động, BHXH và an toàn, vệ sinh lao động, hiệu lực **01/03/2027**. Cho thuê lại lao động chuyển từ cấp phép sang ký quỹ và thông báo; khai báo, điều tra tai nạn và huấn luyện ATVSLĐ có thay đổi. Kỳ báo cáo năm 2026 nộp đầu năm 2027 vẫn theo quy định hiện hành. Kiểm nghị định hướng dẫn trước kỳ 6 tháng đầu năm 2027.
 
 ## 1a. Báo cáo y tế lao động đổi văn bản từ 15/01/2027
 

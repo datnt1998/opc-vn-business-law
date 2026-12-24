@@ -1,6 +1,6 @@
 # 09 — Thuế hộ kinh doanh và hóa đơn điện tử
 
-> **Phạm vi:** HKD/cá nhân kinh doanh tại Việt Nam, kỳ 2026; phần TNCN dưới đây dành cho **cá nhân cư trú**. Bản gốc thu thập 29/10, đối chiếu bổ sung 30/10/2026. **VERIFIED_SOURCE_TEXT / VALIDITY_UNCONFIRMED**: đã đọc điều khoản chỉ ra, chưa khóa toàn bộ sửa đổi đến ngày sử dụng; xem [hồ sơ nguồn](<08-sources.md>). Không phải công cụ quyết toán, tư vấn cá biệt hoặc quyền thao tác hóa đơn thật.
+> **Phạm vi:** HKD/cá nhân kinh doanh tại Việt Nam, kỳ 2026; phần TNCN dưới đây dành cho **cá nhân cư trú**. Bản gốc thu thập 29/10, đối chiếu bổ sung 30/10/2026. **VERIFIED_SOURCE_TEXT / VALIDITY_UNCONFIRMED**: đã đọc điều khoản chỉ ra, chưa khóa toàn bộ sửa đổi đến ngày sử dụng; xem [hồ sơ nguồn](<08-sources.md>). Đợt 24/12/2026 bổ sung NĐ398/2026 và Luật 33/2026 cho kỳ 2027. Không phải công cụ quyết toán, tư vấn cá biệt hoặc quyền thao tác hóa đơn thật.
 
 ## 1. Chốt dữ liệu trước khi trả lời
 
@@ -26,6 +26,14 @@ Nguồn: [NĐ68/2026/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-68
 
 Theo **NĐ68 Điều 4 khoản 5 điểm d**, phương pháp TNCN theo thu nhập phải ổn định **02 năm liên tục** kể từ năm đầu áp dụng. Có vài hóa đơn chi phí không có nghĩa được mỗi kỳ tự chọn cách rẻ hơn.
 
+### Từ kỳ 2027: được chọn tới 10 tỷ
+
+[Luật 33/2026/QH16](https://xaydungchinhsach.chinhphu.vn/gioi-thieu-luat-so-33-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261220102718305.htm) Điều 3 khoản 2, áp dụng từ **kỳ tính thuế 2027**: cá nhân kinh doanh, hộ kinh doanh có doanh thu năm **trên mức không phải nộp thuế đến 10 tỷ đồng** được chọn nộp TNCN theo thu nhập tính thuế hoặc theo thuế suất nhân doanh thu tính thuế. Bảng phía trên với mốc 3 tỷ chỉ dùng cho **kỳ 2026**.
+
+- Hộ từ trên 3 đến 10 tỷ, năm 2026 buộc tính theo thu nhập, sang 2027 có thể chọn lại. So bằng số thật của năm 2026: lãi mỏng thường hợp cách tính theo thu nhập, lãi dày hoặc khó giữ chứng từ thì xét cách theo doanh thu.
+- **Chưa khóa:** quy tắc ổn định 02 năm của NĐ68 xử lý thế nào khi đổi trong 2027. [Dự thảo nghị định của Bộ Tài chính](https://nhandan.vn/go-vuong-khi-ho-kinh-doanh-doi-cach-tinh-thue-nam-2027-post1008531.html) (đầu tháng 12/2026) đề xuất cho đổi mà không chờ đủ 2 năm. Đây là **dự thảo**, chưa thấy bản ký; đừng đổi sổ hay nộp thông báo theo dự thảo.
+- Chọn cách tính theo doanh thu **không** bỏ nghĩa vụ hóa đơn, sổ và GTGT.
+
 ### TNCN: hai cơ sở khác nhau
 
 [Luật109/2025/QH15 Điều 7 khoản 2–4](https://congbao.chinhphu.vn/van-ban/luat-so-109-2025-qh15-468671.htm), đọc cùng [Luật09/2026/QH16 Điều 1, Điều 5 khoản 2](https://congbao.chinhphu.vn/van-ban/luat-so-09-2026-qh16-469536.htm) và NĐ68 đã sửa:
@@ -49,10 +57,15 @@ NĐ68 Điều 5 khoản 1: doanh thu gồm toàn bộ khoản bán hàng/gia cô
 
 ### Thông báo doanh thu và ưu đãi
 
-- NĐ68 Điều 8 khoản 1 điểm a (đã sửa ngưỡng bởi NĐ141): nhánh doanh thu đến ngưỡng vẫn thông báo doanh thu thực tế, mốc **31/01 năm sau**; vượt trong năm phải kiểm nhánh khai từ quý vượt. **NĐ252 Điều 10 khoản 9** tiếp tục dẫn thời hạn HKD theo NĐ68; **Điều 11 khoản 1** loại nhánh HKD dưới ngưỡng khỏi quy tắc chung không phải nộp hồ sơ khai thuế. Không suy “không nộp thuế = không báo doanh thu”.
+- NĐ68 Điều 8 khoản 1 điểm a (đã sửa ngưỡng bởi NĐ141): nhánh doanh thu đến ngưỡng vẫn thông báo doanh thu thực tế, mốc **31/01 năm sau** (doanh thu 2026: hạn **31/01/2027**); vượt trong năm phải kiểm nhánh khai từ quý vượt. **NĐ252 Điều 10 khoản 9** tiếp tục dẫn thời hạn HKD theo NĐ68; **Điều 11 khoản 1** loại nhánh HKD dưới ngưỡng khỏi quy tắc chung không phải nộp hồ sơ khai thuế. Không suy “không nộp thuế = không báo doanh thu”.
 - **Mẫu sau 01/07/2026:** TT89/2026/TT-BTC Điều 99 khoản 1, khoản 4 điểm đ và khoản 5 có hiệu lực từ mốc này, bãi bỏ **một phần** Điều 4 TT18 và thay 6 mẫu; không bãi bỏ toàn bộ TT18. Đọc cùng **QĐ2551/QĐ-BTC ngày 15/09/2026** đính chính tên mẫu, gồm `01/XSBHDCMG-CNKD`, `01/BK-XSBHDCMG`, và Điều 100 về chuyển tiếp. Trước chọn mẫu/lịch cho hồ sơ cụ thể phải kiểm cả Luật Quản lý thuế108/2025, NĐ252 và sửa đổi liên quan; tài liệu này không cung cấp bộ mẫu kê khai đã xác nhận đầy đủ.
 - [NQ198/2025/QH15 Điều 10 khoản 6–7](https://xaydungchinhsach.chinhphu.vn/nghi-quyet-198-2025-qh15-ve-mot-so-co-che-chinh-sach-dac-biet-phat-trien-kinh-te-tu-nhan-119250517191622422.htm): chấm dứt phương pháp khoán và thu/nộp lệ phí môn bài từ **01/01/2026**. Không tự xóa nghĩa vụ còn nợ của kỳ cũ.
-- [NQ43/2026/QH16 Điều 1 khoản 1, Điều 2](https://vanban.chinhphu.vn/?classid=1&docid=219330&orggroupid=1&pageid=27160): giảm **30% số TNCN phải nộp** kỳ 2026 và 2027 từ kinh doanh của cá nhân cư trú có doanh thu từng năm không quá **10 tỷ**; hiệu lực 24/08/2026. Không giảm GTGT, không đổi thuế suất luật định. **Chưa xác minh nghị định hướng dẫn cuối cùng**, không dùng dự thảo để khẳng định cách khấu trừ/hoàn hay tự ngừng kê khai.
+- [NQ43/2026/QH16 Điều 1 khoản 1, Điều 2](https://vanban.chinhphu.vn/?classid=1&docid=219330&orggroupid=1&pageid=27160): giảm **30% số TNCN phải nộp** kỳ 2026 và 2027 từ kinh doanh của cá nhân cư trú có doanh thu từng năm không quá **10 tỷ**; hiệu lực 24/08/2026. Không giảm GTGT, không đổi thuế suất luật định.
+- **Cách khai giảm 30%: [NĐ 398/2026/NĐ-CP](https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-398-2026-nd-cp-ve-giam-thue-thu-nhap-ca-nhan-thue-thu-nhap-doanh-nghiep-doi-voi-ca-nhan-va-doanh-nghiep-119261031044659307.htm) Điều 2**, hiệu lực 29/10/2026. Áp dụng cho cả hai cách tính TNCN.
+  - Dự kiến doanh thu năm ≤ 10 tỷ: nộp **Mẫu 01** của phụ lục cùng tờ khai, tự trừ phần giảm. Vẫn phải khai, không được tự ngừng.
+  - Sàn hoặc tổ chức nộp thay giảm khi khấu trừ và kê theo **Mẫu 02**. Kiểm chứng từ của sàn để không trừ hai lần.
+  - Doanh thu thực tế của tất cả nguồn vượt 10 tỷ: mất phần giảm, nộp bổ sung theo **Mẫu 03** cùng hồ sơ của kỳ có doanh thu lũy kế vượt mức; không tính chậm nộp nếu nộp đúng hạn hồ sơ kỳ đó.
+  - Đã khai mà chưa trừ: khai bổ sung hoặc xử lý khi quyết toán năm; nộp thừa được bù trừ hoặc hoàn.
 
 ## 3. Ai dùng hóa đơn điện tử, có phải máy tính tiền không?
 
